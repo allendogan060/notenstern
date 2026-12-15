@@ -1,0 +1,833 @@
+Kennung;Name;Schulart;Postleitzahl;Ort
+ST-x521918e77c;Berufsbildende Schulen Friedrich List;Berufliche Schule;06108;Halle (Saale)
+ST-x16d52e4721;Berufsbildende Schulen V für Gesundheit, Körperpflege und Sozialpädagogik (Hauptstandort);Schule für Gesundheitsberufe;06108;Halle (Saale)
+ST-x662fd91d0a;Berufsbildende Schulen V für Gesundheit, Körperpflege und Sozialpädagogik (Standort Weidenplan);Schule für Gesundheitsberufe;06108;Halle (Saale)
+ST-x63d54b71e0;Freie Grundschule Friedemann Bach;Grundschule;06108;Halle (Saale)
+ST-xf5f51d7638;Grundschule Neumarkt;Grundschule;06108;Halle (Saale)
+ST-xe1efac0d64;Integrierte Gesamtschule Halle Am Steintor;Gesamtschule;06108;Halle (Saale)
+ST-xacc08c54ec;Lyonel-Feininger-Gymnasium;Gymnasium;06108;Halle (Saale)
+ST-x8f2b687f40;Ausbildungszentrum für Gesundheitsfachberufe;Schule für Gesundheitsberufe;06110;Halle (Saale)
+ST-x471688da31;Gemeinschafts- und Abendsekundarschule August Hermann Francke;Sekundarschule;06110;Halle (Saale)
+ST-xe54567502b;Georg-Cantor-Gymnasium;Gymnasium;06110;Halle (Saale)
+ST-xbb690abc52;Grundschule Am Ludwigsfeld;Grundschule;06110;Halle (Saale)
+ST-x941d16f12f;Grundschule August Hermann Francke;Grundschule;06110;Halle (Saale)
+ST-xc73391e019;Grundschule Glaucha;Grundschule;06110;Halle (Saale)
+ST-xa8246bf4fa;Grundschule Johannesschule;Grundschule;06110;Halle (Saale)
+ST-xeed7d22465;Grundschule Ulrich von Hutten;Grundschule;06110;Halle (Saale)
+ST-xd217db0e10;Integrierte Gesamtschule Am Planetarium;Gesamtschule;06110;Halle (Saale)
+ST-x1a59df4884;Latina August Hermann Francke;;06110;Halle (Saale)
+ST-xc35398ee2f;Montessori-Schule Halle;;06110;Halle (Saale)
+ST-x45ff0ff8b1;Sportschulen Halle;;06110;Halle (Saale)
+ST-x283a589ea5;Berufsbildende Schulen Saalekreis (Standort Carl Wentzel);Berufliche Schule;06112;Halle (Saale)
+ST-x758ec81759;Euro Akademie Halle;Fachschule;06112;Halle (Saale)
+ST-x75ad7d63a0;Förderschule für Lernbehinderte Comeniusschule;Förderschule;06112;Halle (Saale)
+ST-xc8de540120;Gesamtschule „Ulrich von Hutten“;Gesamtschule;06112;Halle (Saale)
+ST-xd669858f74;Grundschule Karl Friedrich Friesen;Grundschule;06112;Halle (Saale)
+ST-x6ca8be80ae;Handwerkerhof Halle (Saale) Haus 1 / Gesamtschule „Ulrich von Hutten“;Gesamtschule;06112;Halle (Saale)
+ST-xd2f49cf76a;Hans-Dietrich-Genscher-Gymnasium;Gymnasium;06112;Halle (Saale)
+ST-x08c9c30ea2;Albrecht-Dürer-Grundschule;Grundschule;06114;Halle (Saale)
+ST-x941dc6b578;Christliche Akademie für Gesundheits- und Pflegeberufe;Schule für Gesundheitsberufe;06114;Halle (Saale)
+ST-x6ea813aac7;Giebichenstein-Gymnasium Thomas Müntzer;Gymnasium;06114;Halle (Saale)
+ST-x9514e906d2;Grundschule Gotthold Ephraim Lessing;Grundschule;06114;Halle (Saale)
+ST-x0b15d3aaea;Grundschule Wittekind;Grundschule;06114;Halle (Saale)
+ST-x9df4026e9b;Sekundarschule Johann Christian Reil;Sekundarschule;06114;Halle (Saale)
+ST-x8148897e28;Grundschule Büschdorf;Grundschule;06116;Halle (Saale)
+ST-x734eefbda9;Grundschule Diemitz / Freiimfelde;Grundschule;06116;Halle (Saale)
+ST-x66587dad0c;Grundschule Kanena / Reideburg;Grundschule;06116;Halle (Saale)
+ST-x0352f2b9c9;Grundschule Frohe Zukunft;Grundschule;06118;Halle (Saale)
+ST-xef2ba07caa;Grundschule „Hans Christian Andersen“;Grundschule;06118;Halle (Saale)
+ST-xfd96fe3edb;Saaleschule für (H)alle;;06118;Halle (Saale)
+ST-x878151eb4a;Evangelische Grundschule Halle;Grundschule;06120;Halle (Saale)
+ST-xd2877d8ef7;Grundschule Dölau;Grundschule;06120;Halle (Saale)
+ST-x27304ac16b;Grundschule Heideschule;Grundschule;06120;Halle (Saale)
+ST-xb644c98182;Kröllwitz-Grundschule;Grundschule;06120;Halle (Saale)
+ST-xc44dc1cafc;Grundschule Am Heiderand;Grundschule;06122;Halle (Saale)
+ST-x2ce901090d;Kooperative Gesamtschule Wilhelm von Humboldt;Gesamtschule;06122;Halle (Saale)
+ST-x74921233a6;LILIEN-Grundschule;Grundschule;06122;Halle (Saale)
+ST-xf821b89d8b;Berufsbildende Schulen III Johann Christoph von Dreyhaupt;Berufliche Schule;06124;Halle (Saale)
+ST-x7d0ffb5bea;Christian-Wolff-Gymnasium;Gymnasium;06124;Halle (Saale)
+ST-x3f43cf81ae;Erste Kreativitätsschule;;06124;Halle (Saale)
+ST-x1ae4e227f4;Gemeinschaftsschule Kastanienallee;Gemeinschaftsschule;06124;Halle (Saale)
+ST-xa40f1622ea;Grundschule am Kirchteich;Grundschule;06124;Halle (Saale)
+ST-xa3eb7a8bc3;Grundschule Kastanienallee;Grundschule;06124;Halle (Saale)
+ST-x7da336e3dd;Grundschule Rosa Luxemburg;Grundschule;06124;Halle (Saale)
+ST-xa315fb8c1b;Landesbildungszentrum für Blinde und Sehbehinderte „Hermann von Helmholtz“;Förderschule;06124;Halle (Saale)
+ST-xd943a5e11d;Salzmann-Schule;;06124;Halle (Saale)
+ST-x86ea2282b2;Schule des Lebens Helen Keller;;06124;Halle (Saale)
+ST-x1eae9b3a1d;Berufsbildende Schulen Gutjahr;Berufliche Schule;06126;Halle (Saale)
+ST-x42972de724;Berufsschule DRK;Berufsschule;06126;Halle (Saale)
+ST-xc32d9b0f57;DRK und ASB Landesrettungsschule;Schule für Gesundheitsberufe;06126;Halle (Saale)
+ST-x67b3991672;Gemeinschaftsschule Heinrich Heine;Gemeinschaftsschule;06126;Halle (Saale)
+ST-xf7954979a3;Grundschule Nietleben;Grundschule;06126;Halle (Saale)
+ST-x985e7e9a99;Grundschule Otfried Preußler;Grundschule;06126;Halle (Saale)
+ST-x1e35c880a2;Schule des Zweiten Bildungsweges;Schule für Erwachsene;06126;Halle (Saale)
+ST-x4f32579c21;Förderschule Pestalozzi;Förderschule;06128;Halle (Saale)
+ST-xb86dbda0be;Grundschule Diesterweg;Grundschule;06128;Halle (Saale)
+ST-x8925454349;Grundschule Südstadt;Grundschule;06128;Halle (Saale)
+ST-x08b619accf;Gymnasium Südstadt;Gymnasium;06128;Halle (Saale)
+ST-x10fb0d654e;Marguerite Friedlaender Gesamtschule;Gesamtschule;06128;Halle (Saale)
+ST-x40966187aa;Schule am Lebensbaum;;06128;Halle (Saale)
+ST-xbc61b91940;Elisabeth-Gymnasium;Gymnasium;06130;Halle (Saale)
+ST-x289836a6a7;Grundschule Auenschule;Grundschule;06130;Halle (Saale)
+ST-x0c4c7eb7ff;Grundschule Silberwald (Ausweichstandort);Grundschule;06130;Halle (Saale)
+ST-xe9e1ab3e5a;Landesbildungszentrum für Hörgeschädigte „Albert Klotz“;Förderschule;06130;Halle (Saale)
+ST-x9ea5d0ffb6;Landesbildungszentrum für Körperbehinderte;Förderschule;06130;Halle (Saale)
+ST-xbcb6be4f1e;Sekundarschule Am Fliederweg;Sekundarschule;06130;Halle (Saale)
+ST-x5e73f95c76;St. Franziskus-Grundschule;Grundschule;06130;Halle (Saale)
+ST-x6eb84615ee;St. Mauritius-Sekundarschule;Sekundarschule;06130;Halle (Saale)
+ST-x916854fad5;Förderschule Astrid Lindgren;Förderschule;06132;Halle (Saale)
+ST-xbec696a2ce;Förderschule Janusz Korczak;Förderschule;06132;Halle (Saale)
+ST-x76178fab33;Freie Waldorfschule Halle;Waldorfschule;06132;Halle (Saale)
+ST-xa444e173ff;Friedenschule;;06132;Halle (Saale)
+ST-xe3bf42a33c;Grundschule Hanoier Straße;Grundschule;06132;Halle (Saale)
+ST-x4ca05bc289;Grundschule Radewell;Grundschule;06132;Halle (Saale)
+ST-xbc6428d8cf;Grundschule Silberwald;Grundschule;06132;Halle (Saale)
+ST-x479e09b4d5;Sekundarschule Halle-Süd;Sekundarschule;06132;Halle (Saale)
+ST-xaa72c9e37e;Sprachheilschule Halle;Förderschule;06132;Halle (Saale)
+ST-x685e53b429;Grundschule „Am Talkessel“;Grundschule;06179;Teutschenthal
+ST-x39a8fd3395;Sekundarschule „Würdetal“;Sekundarschule;06179;Teutschenthal
+ST-x35d37d1332;Grundschule Dieskau;Grundschule;06184;Kabelsketal
+ST-x42c74dce3f;Grundschule Gröbers;Grundschule;06184;Kabelsketal
+ST-x13442f3911;Sekundarschule „Prof. Otto Schmeil“ Gröbers;Sekundarschule;06184;Kabelsketal
+ST-x1b2d5342c4;Bergschule Landsberg;;06188;Landsberg
+ST-x040e0173ea;Bildungscampus Landsberg;;06188;Landsberg
+ST-xb0a1b7ded8;Evangelische Grundschule Martin Luther;Grundschule;06188;Landsberg
+ST-x748cd151f6;Grundschule „Am Mühlberg“;Grundschule;06188;Landsberg
+ST-xf4230bae4c;Grundschule Niemberg;Grundschule;06188;Landsberg
+ST-x5bc68c96d1;Grundschule Peißen;Grundschule;06188;Landsberg
+ST-xb6c7536c10;Gymnasium Landsberg;Gymnasium;06188;Landsberg
+ST-xfb89b0a0fc;Regenbogenschule;;06188;Landsberg
+ST-xf7049a6fc9;Sekundarschule „An der Doppelkapelle“ Landsberg;Sekundarschule;06188;Landsberg
+ST-xe603d550d8;Grundschule Sennewitz;Grundschule;06193;Petersberg
+ST-x8b03190135;Grundschule Wallwitz;Grundschule;06193;Petersberg
+ST-x026e1c0091;Burg-Gymnasium Wettin;Gymnasium;06193;Wettin-Löbejün
+ST-x136c4a5db6;Burg-Gymnasium Wohnheim;Gymnasium;06193;Wettin-Löbejün
+ST-x9468a29248;Carl-Loewe-Grundschule;Grundschule;06193;Wettin-Löbejün
+ST-x7a29eb99dd;Grundschule Wettin;Grundschule;06193;Wettin-Löbejün
+ST-xd5994b0c62;Sekundarschule An der Weinstrasse;Sekundarschule;06198;Salzatal
+ST-xd0da5f7def;Domgymnasium Merseburg;Gymnasium;06217;Merseburg
+ST-xaae1080e65;Dürerschule Merseburg;;06217;Merseburg
+ST-x2bb812e3d8;Goethe-Schule Merseburg;;06217;Merseburg
+ST-xcc250e84b3;Grundschule „Albrecht Dürer“ Merseburg;Grundschule;06217;Merseburg
+ST-xea30a0761f;Grundschule „Am Geiseltaltor“;Grundschule;06217;Merseburg
+ST-xe0d8a2586f;Grundschule Geusa;Grundschule;06217;Merseburg
+ST-xf52a0784ec;Grundschule im Rosental;Grundschule;06217;Merseburg
+ST-x7ad556a558;Grundschule Joliot Curie;Grundschule;06217;Merseburg
+ST-x08caf98428;Grundschule Merseburg-West;Grundschule;06217;Merseburg
+ST-xa0d7e76054;Gymnasium „J. G. Herder“;Gymnasium;06217;Merseburg
+ST-xc7267d961d;Johannes-Schule Merseburg;;06217;Merseburg
+ST-x1c3c787cdf;Sekundarschule „Albrecht Dürer“ Merseburg;Sekundarschule;06217;Merseburg
+ST-x86104cd6fe;Friedrich-Engels-Schule;;06231;Bad Dürrenberg
+ST-x179a342ff4;Grundschule Tollwitz;Grundschule;06231;Bad Dürrenberg
+ST-xdabf5bc349;Johann-Gottfried-Borlach Gemeinschaftsschule Bad Dürrenberg;Gemeinschaftsschule;06231;Bad Dürrenberg
+ST-x87b20b6635;Johann-Gottfried-Borlach Sekundarschule;Sekundarschule;06231;Bad Dürrenberg
+ST-xd99ac84882;August-Bebel-Schule;;06237;Leuna
+ST-x13086bb539;Berufsschule Leuna;Berufsschule;06237;Leuna
+ST-x74a3aeae04;Freie Grundschule Spergau;Grundschule;06237;Leuna
+ST-x04d73e7bd8;„Friedrich-Ludwig-Jahn“ Grundschule Leuna;Grundschule;06237;Leuna
+ST-x1556282ad6;Grundschule „Thomas Müntzer“ Kötzschau;Grundschule;06237;Leuna
+ST-xf627220c42;Sekundarschule Bertolt Brecht;Sekundarschule;06237;Leuna
+ST-xf863f48313;Förderschule „H. Kielhorn“ Großkayna;Förderschule;06242;Braunsbedra
+ST-x2e3a7bcebe;Grundschule Roßbach;Grundschule;06242;Braunsbedra
+ST-xef72296886;Lessing-Grundschule Braunsbedra;Grundschule;06242;Braunsbedra
+ST-x681784c6f3;Sekundarschule „Unteres Geiseltal“;Sekundarschule;06242;Braunsbedra
+ST-x3dda272d86;Goethe-Schule Bad Lauchstädt;;06246;Goethestadt Bad Lauchstädt
+ST-x247eb98fa1;Grundschule Bad Lauchstädt;Grundschule;06246;Goethestadt Bad Lauchstädt
+ST-xf35ae751d3;Grundschule Klobikau;Grundschule;06246;Goethestadt Bad Lauchstädt
+ST-x2f9b3d02dc;Freies Gymnasium Geiseltal;Gymnasium;06249;Mücheln (Geiseltal)
+ST-xfde14d3461;Grundschule „Geschwister Scholl“;Grundschule;06249;Mücheln (Geiseltal)
+ST-xefb5562724;Sekundarschule „Adolf Holst“;Sekundarschule;06249;Mücheln (Geiseltal)
+ST-x0201709dd1;Grundschule Astrid Lindgren;Grundschule;06258;Schkopau
+ST-x6bbd8ab61b;Grundschule Döllnitz;Grundschule;06258;Schkopau
+ST-x1e165a7407;Grundschule „Paul Maar“;Grundschule;06258;Schkopau
+ST-x1db003f2a1;Grundschule Wallendorf;Grundschule;06258;Schkopau
+ST-x5a9cac397e;Sekundarschule Saale-Elster-Auen;Sekundarschule;06258;Schkopau
+ST-xdb3114b39c;Grundschule Barnstädt;Grundschule;06268;Barnstädt
+ST-xad3f62aebd;Grundschule Langeneichstädt;Grundschule;06268;Mücheln (Geiseltal)
+ST-x3e5632fd16;Burgstadtgymnasium;Gymnasium;06268;Querfurt
+ST-xe2a0632213;Grundschule „Philipp Müller“;Grundschule;06268;Querfurt
+ST-x037d0a2b8a;Grundschule „Am Weinberg“;Grundschule;06279;Farnstädt
+ST-x3d8d63f4f4;BbS Mansfeld - Südharz;Berufliche Schule;06295;Lutherstadt Eisleben
+ST-xf3557088eb;Berufsbildende Schulen;Berufliche Schule;06295;Lutherstadt Eisleben
+ST-x57dfd6881d;Grundschule „Geschwister Scholl“;Grundschule;06295;Lutherstadt Eisleben
+ST-xe5cc5d2846;Grundschule Schlossplatz;Grundschule;06295;Lutherstadt Eisleben
+ST-xdb900349d9;Grundschule „Torgartenstraße“;Grundschule;06295;Lutherstadt Eisleben
+ST-x71ce57782c;Katharinenschule;;06295;Lutherstadt Eisleben
+ST-xdbde79d8a9;Martin-Luther-Gymnasium;Gymnasium;06295;Lutherstadt Eisleben
+ST-x5b595b8683;Kooperative Gesamtschule Benndorf;Gesamtschule;06308;Benndorf
+ST-x0588eebc38;Sekundarschule Benndorf;Sekundarschule;06308;Benndorf
+ST-x4487fc049c;Grundschule;Grundschule;06308;Klostermansfeld
+ST-xab66460d5b;Grundschule;Grundschule;06311;Helbra
+ST-x18b7be0352;Grundschule Ahlsdorf;Grundschule;06313;Ahlsdorf
+ST-xda6898a7df;Grundschule Erdeborn;Grundschule;06317;Seegebiet Mansfelder Land
+ST-x44a4fe9450;Grundschule Wansleben;Grundschule;06317;Seegebiet Mansfelder Land
+ST-x000216e8a0;Ganztagsschule „Anne Frank“ Hettstedt;;06333;Hettstedt
+ST-x495934bdda;Grundschule am Markt;Grundschule;06333;Hettstedt
+ST-x102cee4ce9;Novalis-Grundschule;Grundschule;06333;Hettstedt
+ST-xaf0005f8ff;Waldschule;;06333;Hettstedt
+ST-x86c8615632;Wilhelm und Alexander von Humboldt Gymnasium;Gymnasium;06333;Hettstedt
+ST-x03dc1f0794;Grundschule Großörner;Grundschule;06343;Mansfeld
+ST-xa449af4048;Berufsbildende Schulen Anhalt-Bitterfeld Standort Köthen;Berufliche Schule;06366;Köthen (Anhalt)
+ST-x42e27f034a;Evangelische Grundschule;Grundschule;06366;Köthen (Anhalt)
+ST-x78b2a702ea;Förderschule (LB) „Dr. Samuel Hahnemann“;Förderschule;06366;Köthen (Anhalt)
+ST-x361109d62e;Freie Schule Anhalt;;06366;Köthen (Anhalt)
+ST-xd76c6a8f1c;Grundschule „Johann Friedrich Naumann“;Grundschule;06366;Köthen (Anhalt)
+ST-x7c4aa86986;Grundschule „Regenbogen“;Grundschule;06366;Köthen (Anhalt)
+ST-x5c954bc875;Grundschule Wolfgang Ratke;Grundschule;06366;Köthen (Anhalt)
+ST-x5e20fb6cad;Kastanienschule - Grundschule;Grundschule;06366;Köthen (Anhalt)
+ST-xf5379f352e;Ludwigsgymnasium;Gymnasium;06366;Köthen (Anhalt)
+ST-x50cce40194;Regenbogenschule;;06366;Köthen (Anhalt)
+ST-x24d4f13aaa;Sekundarschule „An der Rüsternbreite“;Sekundarschule;06366;Köthen (Anhalt)
+ST-x988f3dc2f7;Sekundarschule „Völkerfreundschaft“;Sekundarschule;06366;Köthen (Anhalt)
+ST-x6202c45bca;Grundschule Radegast;Grundschule;06369;Südliches Anhalt
+ST-x2219c7e608;„Schule des Friedens“ Grundschule Görzig;Grundschule;06369;Südliches Anhalt
+ST-x4c383214f0;Grundschule „Elbe-Schule“;Grundschule;06385;Aken (Elbe)
+ST-xe270df2bc8;Grundschule „Werner-Nolopp-Schule“;Grundschule;06385;Aken (Elbe)
+ST-x5838f2c6d2;Sekundarschule;Sekundarschule;06385;Aken (Elbe)
+ST-x6c33ab7cb6;Grundschule „Alfred Wirth“;Grundschule;06386;Osternienburger Land
+ST-x65996ecfbf;Grundschule „Käthe Kollwitz“;Grundschule;06386;Südliches Anhalt
+ST-x9e8a0de1e0;Grundschule Edderitz;Grundschule;06388;Südliches Anhalt
+ST-x15a8b7bccb;Berufsbildende Schule Schönebeck Außenstelle Bernburg;Berufliche Schule;06406;Bernburg
+ST-xbc1ef417eb;Campus Technicus;;06406;Bernburg
+ST-x20f3f5afc5;Grundschule „Adolph Diesterweg“ Bernburg;Grundschule;06406;Bernburg
+ST-x560dfe00ab;Grundschule Baalberge;Grundschule;06406;Bernburg
+ST-xa750c4d23d;Grundschule Franz-Mehring;Grundschule;06406;Bernburg
+ST-x640100d397;Grundschule „Regenbogen“;Grundschule;06406;Bernburg
+ST-x3a55f42231;Gymnasium Carolinum;Gymnasium;06406;Bernburg
+ST-xdcf967d66c;Schule für geistig behinderte Menschen „Lebensweg“;Förderschule;06406;Bernburg
+ST-x637944fc8a;Schule für lernbehinderte Menschen „Otto Dorn“;Förderschule;06406;Bernburg
+ST-xe319bfb9fa;Schule Martinszentrum;;06406;Bernburg
+ST-x84c1a385ca;Sekundarschule „Süd-Ost“;Sekundarschule;06406;Bernburg
+ST-xeff80e9854;Grundschule;Grundschule;06420;Könnern
+ST-xfa5022f130;Schulzentrum;;06420;Könnern
+ST-xb9ffe28f1a;Sekundarschule;Sekundarschule;06420;Könnern
+ST-x6a5838596d;Grundschule Alsleben;Grundschule;06425;Alsleben
+ST-xdd52d94e39;Grundschule Nienburg;Grundschule;06429;Nienburg (Saale)
+ST-x827b03b681;Sekundarschule „Happy Children“;Sekundarschule;06429;Nienburg (Saale)
+ST-x49c12b9845;Albert Schweitzer Ganztagsschule;;06449;Aschersleben
+ST-xb9ff86724d;Berufsbildende Schule;Berufliche Schule;06449;Aschersleben
+ST-x2c6318c161;Concordia Grundschule;Grundschule;06449;Aschersleben
+ST-xbb86bf1270;Europaschule Gymnasium Stephaneum;Gymnasium;06449;Aschersleben
+ST-xfee66572d1;Freie Montessori-Grundschule Aschersleben und Evangelische Grundschule Aschersleben;Grundschule;06449;Aschersleben
+ST-x06f10b4007;Gemeinschaftsschule „Adam-Olearius-Schule“ (Ganztagsschule);Gemeinschaftsschule;06449;Aschersleben
+ST-xf26a508671;Grundschule Pfeilergraben;Grundschule;06449;Aschersleben
+ST-xdf3d70b2c3;Luisenschule;;06449;Aschersleben
+ST-xb851b1c26b;Sekundarschule Burgschule Aschersleben;Sekundarschule;06449;Aschersleben
+ST-xe48ad7648d;Grundschule „Wippertal“;Grundschule;06449;Giersleben
+ST-x883a125dc6;Grundschule Sandersleben;Grundschule;06456;Arnstein
+ST-xab5c7c1945;Grundschule Hedersleben;Grundschule;06458;Hedersleben
+ST-x842348c66a;Sekundarschule „Ludwig Gleim“;Sekundarschule;06463;Falkenstein/Harz
+ST-xc5334cd1b6;Grundschule Kaethe Schulken;Grundschule;06466;Seeland
+ST-xd95d99ad77;Grundschule Prinzenhaus;Grundschule;06467;Seeland
+ST-xcad2a8bd41;Seelandschule Nachterstedt;;06469;Seeland
+ST-x56612531d9;Berufsbildende Schule J. P. C. Mette;Berufliche Schule;06484;Quedlinburg
+ST-x45a25659d9;Bosseschule;;06484;Quedlinburg
+ST-x1f3620a357;David-Sachs-Schule;;06484;Quedlinburg
+ST-xc9191d012a;Ernst-Bansi-Sekundarschule;Sekundarschule;06484;Quedlinburg
+ST-xc3b6577dde;Grundschule Am Heinrichsplatz;Grundschule;06484;Quedlinburg
+ST-xc146f25ab6;Grundschule Süderstadt;Grundschule;06484;Quedlinburg
+ST-x4beb8dd0a9;GutsMuths-Gymnasium;Gymnasium;06484;Quedlinburg
+ST-x221fb6f2ad;GutsMuths-Gymnasium (Konvent);Gymnasium;06484;Quedlinburg
+ST-x90936bc017;Integrationsschule Am Kleers;;06484;Quedlinburg
+ST-x9d6e685c51;Marktschule;;06484;Quedlinburg
+ST-xe114517742;Neustädter Grundschule;Grundschule;06484;Quedlinburg
+ST-xd6c4548596;Grundschule Gernrode;Grundschule;06485;Quedlinburg
+ST-x63dea9a99d;Sekundarschule Hagenberg;Sekundarschule;06485;Quedlinburg
+ST-x71401109e8;Brinckmeier Grundschule;Grundschule;06493;Ballenstedt
+ST-xc2044ca1b1;Friederiken Grundschule;Grundschule;06493;Ballenstedt
+ST-x5fa4795f59;Grundschule Rieder;Grundschule;06493;Ballenstedt
+ST-x7d40618017;Wolterstorff-Gymnasium;Gymnasium;06493;Ballenstedt
+ST-xbd627f1295;Gemeinschaftsschule Harzgerode;Gemeinschaftsschule;06493;Harzgerode
+ST-xe677d5f4d9;Grundschule;Grundschule;06493;Harzgerode
+ST-x62eaca0415;Grundschule „An der Teufelsmauer“;Grundschule;06502;Blankenburg
+ST-x60b7b96529;Europagymnasium Richard v. Weizsäcker;Gymnasium;06502;Thale
+ST-x51495d950e;Freie Ganztagsschule Neinstedt;;06502;Thale
+ST-x43603ef61e;Freie Waldorfschule Thale;Waldorfschule;06502;Thale
+ST-x5f4f618865;Geschwister-Scholl-Grundschule;Grundschule;06502;Thale
+ST-x3066bb7a4f;Grundschule;Grundschule;06502;Thale
+ST-xff8a781a52;Grundschule „Auf den Höhen“;Grundschule;06502;Thale
+ST-x3d859fc4d4;Grundschule Auf den Höhen Thale, Teilstandort Friedrichsbrunn;Grundschule;06502;Thale
+ST-x65a18fc530;Grundschule H. C. Andersen;Grundschule;06502;Thale
+ST-x206aa018e2;Grundschule Westerhausen;Grundschule;06502;Thale
+ST-xe8db338c7d;Sekundarschule Thale/Nord;Sekundarschule;06502;Thale
+ST-x134a32552e;BbS Mansfeld Südharz;Berufliche Schule;06526;Sangerhausen
+ST-x0fb8e1182a;CJD Förderschule;Förderschule;06526;Sangerhausen
+ST-x4515e2b42c;Geschwister-Scholl-Gymnasium;Gymnasium;06526;Sangerhausen
+ST-x1a13f2b399;Goethe Schule;;06526;Sangerhausen
+ST-x6934040431;Grundschule Oberröblingen;Grundschule;06526;Sangerhausen
+ST-x7bb118a9c2;Grundschule Othal;Grundschule;06526;Sangerhausen
+ST-xc2583aacff;Grundschule Riestedt;Grundschule;06526;Sangerhausen
+ST-xc197f44a2f;Grundschule Südwest;Grundschule;06526;Sangerhausen
+ST-x563627eb7f;Grundschule Wippra;Grundschule;06526;Sangerhausen
+ST-x0062f5aa98;Sekundarschule Thomas Müntzer;Sekundarschule;06526;Sangerhausen
+ST-xe7c4fa99d2;SKY Pflegekademie;Schule für Gesundheitsberufe;06526;Sangerhausen
+ST-x4b2b98bfd8;Grundschule „Goldene Aue“;Grundschule;06528;Wallhausen
+ST-x32b1ae41d5;Grundschule;Grundschule;06536;Berga
+ST-xbb71f8a33f;Grundschule Stolberg;Grundschule;06536;Südharz
+ST-xd4d751d596;Grundschule „Thyratal“;Grundschule;06536;Südharz
+ST-xee066ebcc9;Sekundarschule Roßla;Sekundarschule;06536;Südharz
+ST-x5a1f9943bb;Südharzschule Roßla;;06536;Südharz
+ST-x1b411c5abf;Grundschule;Grundschule;06536;Südharz / OT Hayn
+ST-x3ce0c52d1d;Burg-Grundschule;Grundschule;06537;Kelbra (Kyffhäuser)
+ST-xf3496b34b8;Goethe-Gymnasium;Gymnasium;06537;Kelbra (Kyffhäuser)
+ST-x973b155ccc;Grundschule Allstedt;Grundschule;06542;Allstedt
+ST-x4d4548b57f;Grundschule Holdenstedt;Grundschule;06542;Allstedt
+ST-x90a6fd8c22;Sekundarschule „Thomas Müntzer“;Sekundarschule;06542;Allstedt
+ST-x98bd1054a6;Thomas-Müntzer-Grundschule;Grundschule;06618;Molauer Land
+ST-x234ea2ddef;Albert Schweitzer Sekundarschule;Sekundarschule;06618;Naumburg (Saale)
+ST-xafdf966a62;Alexander-von-Humboldt-Schule;;06618;Naumburg (Saale)
+ST-xc12d6cc355;Berufsbildende Schulen Burgenlandkreis;Berufliche Schule;06618;Naumburg (Saale)
+ST-x2d8c1207a9;Dom-Gymnasium;Gymnasium;06618;Naumburg (Saale)
+ST-x674f705d84;Domgymnasium;Gymnasium;06618;Naumburg (Saale)
+ST-xcc975cdf94;Ev. Domschule St. Martin;;06618;Naumburg (Saale)
+ST-x483d22436f;Freie Schule Jan Hus;;06618;Naumburg (Saale)
+ST-xb7b608fc69;Georgen-Schule;;06618;Naumburg (Saale)
+ST-x2753a36dd2;Grundschule Max Klinger;Grundschule;06618;Naumburg (Saale)
+ST-xdf3393794c;Pestalozzischule;;06618;Naumburg (Saale)
+ST-x61bfb23df1;Salztorschule;;06618;Naumburg (Saale)
+ST-x1c2292d8d1;Uta-Schule;;06618;Naumburg (Saale)
+ST-xf54036bf7a;Grundschule Bergschule;Grundschule;06628;Naumburg (Saale)
+ST-x8d87edfe8d;Landesschule Pforta;;06628;Naumburg (Saale)
+ST-xb6d32b966b;Burgenland-Gymnasium Laucha;Gymnasium;06636;Laucha an der Unstrut
+ST-x7715c25304;Grundschule Friedrich Bödecker;Grundschule;06636;Laucha an der Unstrut
+ST-x35be5a7004;Grundschule Nebra;Grundschule;06642;Nebra (Unstrut)
+ST-xd4c4af8d21;Sekundarschule Bad Bibra;Sekundarschule;06647;Bad Bibra
+ST-x3f9b554fcb;Grundschule Saubach 1;Grundschule;06647;Finneland
+ST-x1501a966a4;Grundschule Eckartsberga;Grundschule;06648;Eckartsberga
+ST-x359be5ff71;Adam-Ries Grundschule Uichteritz;Grundschule;06667;Weißenfels
+ST-xb5ed336221;Bergschule;;06667;Weißenfels
+ST-x23957f7bf4;Beuditzschule;;06667;Weißenfels
+ST-x522b4ce2b0;Euro-Akademie;Fachschule;06667;Weißenfels
+ST-x6f2fbcc155;Goethe Gymnasium;Gymnasium;06667;Weißenfels
+ST-x11ec38036e;Goethegymnasium;Gymnasium;06667;Weißenfels
+ST-xa6876aeefb;Grundschule Albert Einstein;Grundschule;06667;Weißenfels
+ST-x0479d21727;Grundschule Leißling;Grundschule;06667;Weißenfels
+ST-xba23313311;Grundschule Tagewerben-Reichardtswerben;Grundschule;06667;Weißenfels
+ST-x48c415a0da;Ökoweg Schule;;06667;Weißenfels
+ST-x59b24a0bba;Ökowegschule;;06667;Weißenfels
+ST-xe721e9015a;Pestalozzi-Sonderschule;Förderschule;06667;Weißenfels
+ST-x89f034a753;Schlossgartenschule;;06667;Weißenfels
+ST-xe58b116245;Grundschule Granschütz;Grundschule;06679;Hohenmölsen
+ST-x3e5a2f4e6f;Grundschule Hohenmölsen;Grundschule;06679;Hohenmölsen
+ST-x89b23cb25e;Pestalozischule Hohenmölsen;;06679;Hohenmölsen
+ST-xad8d2e545c;Sekundarschule „Drei Türme“;Sekundarschule;06679;Hohenmölsen
+ST-x46b5e6ca8c;Grundschule „Schule am Steinweg“;Grundschule;06682;Teuchern
+ST-x16ff9e1645;Schule am Steinweg;;06682;Teuchern
+ST-xb9a4dc5ca9;Grundschule Lützen;Grundschule;06686;Lützen
+ST-x38aae82808;Grundschule Großkorbetha;Grundschule;06688;Weißenfels
+ST-x340da2ce5f;Grundschule Nonnewitz;Grundschule;06711;Zeitz
+ST-x3cae4245d8;Grundschule Droßdorf;Grundschule;06712;Gutenborn
+ST-xbfdb4f7aad;Berufsbildende Schulen Burgenlandkreis;Berufliche Schule;06712;Zeitz
+ST-x93e48a06c3;Förderschule für Geistigbehinderte „Johann Traugott Weise“;Förderschule;06712;Zeitz
+ST-x38fb7fdae8;Geschwister-Scholl-Gymnasium;Gymnasium;06712;Zeitz
+ST-xaea9eea89e;Grundschule Bergsiedlung;Grundschule;06712;Zeitz
+ST-xc61aa53fb4;Grundschule Elstervorstadt;Grundschule;06712;Zeitz
+ST-xd461697f63;Grundschule „Schnaudertal“ Kayna;Grundschule;06712;Zeitz
+ST-x28f10a2fc0;Grundschule Stadtmitte / Sekundarschule III;Grund- und weiterführende Schule;06712;Zeitz
+ST-x41b4478646;Grundschule Zeitz-Ost / Evangelische Grundschule;Grundschule;06712;Zeitz
+ST-xa69092ce3a;Grundschule Zeitz-Rasberg;Grundschule;06712;Zeitz
+ST-x095c010e47;Städtische Sekundarschule „Am Schwanenteich“;Sekundarschule;06712;Zeitz
+ST-xcdc301925c;Grundschule Osterfeld;Grundschule;06721;Osterfeld
+ST-xa9404bea01;CJD Christophorusschule;;06722;Droyßig
+ST-x5b4c91e7e7;Grundschule Droyßig;Grundschule;06722;Droyßig
+ST-x6625b23c21;Sekundarschule Droyßig;Sekundarschule;06722;Droyßig
+ST-x805ae2b57e;Grundschule Rehmsdorf;Grundschule;06729;Elsteraue
+ST-x9c426b0e8a;Grundschule Tröglitz;Grundschule;06729;Elsteraue
+ST-x03f7faa247;Sekundarschule Elsteraue Reuden;Sekundarschule;06729;Elsteraue
+ST-x5d754292e4;Akademie für Pflegeberufe;Schule für Gesundheitsberufe;06749;Bitterfeld-Wolfen
+ST-x9a7642ceed;Berufschulzentrum „August von Parseval“;;06749;Bitterfeld-Wolfen
+ST-x520230df86;Erich-Kästner-Schule;;06749;Bitterfeld-Wolfen
+ST-x674b7f0cec;Europagymnasium „Walther Rathenau“;Gymnasium;06749;Bitterfeld-Wolfen
+ST-x92da4b666b;Grundschule Anhaltsiedlung;Grundschule;06749;Bitterfeld-Wolfen
+ST-x3669314dd5;Grundschule Anhaltssiedlung;Grundschule;06749;Bitterfeld-Wolfen
+ST-xcf635b5c9d;Grundschule Pestalozzi;Grundschule;06749;Bitterfeld-Wolfen
+ST-xf40f9b562b;Sekundarschule Helene-Lange;Sekundarschule;06749;Bitterfeld-Wolfen
+ST-x0763189e90;Erich-Weinert-Grundschule;Grundschule;06766;Bitterfeld-Wolfen
+ST-x67da6256f4;Grundschule Steinfurth;Grundschule;06766;Bitterfeld-Wolfen
+ST-xcdfca5fe70;Heinrich-Heine-Gymnasium;Gymnasium;06766;Bitterfeld-Wolfen
+ST-xbcf04f7c3d;Sekundarschule „Erich-Weinert“ Wolfen;Sekundarschule;06766;Bitterfeld-Wolfen
+ST-x6899686270;Sekundarschule I Wolfen-Nord;Sekundarschule;06766;Bitterfeld-Wolfen
+ST-xad0b070de6;Pestalozzischule;;06772;Gräfenhainichen
+ST-xd10873a095;Grundschule „Johannes Gutenberg“;Grundschule;06773;Gräfenhainichen
+ST-x28435b61f1;Heideschule Schköna;;06773;Gräfenhainichen
+ST-xcac60c908f;Paul-Gerhardt-Gymnasium;Gymnasium;06773;Gräfenhainichen
+ST-x010d38feb7;Sekundarschule „Ferropolis-Schule“;Sekundarschule;06773;Gräfenhainichen
+ST-x12168915cd;Bernsteinschule Friedersdorf;;06774;Muldestausee
+ST-xda02665112;Gemeinschaftsschule Muldenstein;Gemeinschaftsschule;06774;Muldestausee
+ST-x9a1a1da392;Grundschule „Heideschule“ Gossa;Grundschule;06774;Muldestausee
+ST-x037ce7305f;Grundschule Pouch;Grundschule;06774;Muldestausee
+ST-x8bfc5549ec;Grundschule Rösa;Grundschule;06774;Muldestausee
+ST-x1ecb26052f;Sekundarschule Muldenstein;Sekundarschule;06774;Muldestausee
+ST-x4908ef95be;Sekundarschule Raguhn;Sekundarschule;06779;Raguhn-Jeßnitz
+ST-xda977e92e6;Grundschule Zörbig;Grundschule;06780;Zörbig
+ST-x54aff77cd3;Sekundarschule Zörbig;Sekundarschule;06780;Zörbig
+ST-x1c7bfb4a80;Gesamtschule im Gartenreich;Gesamtschule;06785;Oranienbaum-Wörlitz
+ST-x196f6469e6;Luisenschule Wörlitz;;06785;Oranienbaum-Wörlitz
+ST-x87afd6b80f;Grundschule „Am Wäldchen“;Grundschule;06792;Sandersdorf-Brehna
+ST-x4566bafa95;Grundschule Zscherndorf;Grundschule;06792;Sandersdorf-Brehna
+ST-xb451efcef7;Grundschule Brehna;Grundschule;06796;Sandersdorf-Brehna
+ST-xfa86bba179;Euro Akademie;Fachschule;06803;Bitterfeld-Wolfen
+ST-x9f3460df4b;Grundschule „Geschwister Scholl“;Grundschule;06803;Bitterfeld-Wolfen
+ST-x200d5ce6ed;Grundschule Holzweißig;Grundschule;06808;Bitterfeld-Wolfen
+ST-xe829ef8b6d;Grundschule Holzweißig;Grundschule;06808;Holzweißig
+ST-xb69d42cc53;Sekundarschule „Adolph Diesterweg“ Roitzsch;Sekundarschule;06809;Sandersdorf-Brehna
+ST-xc719421e98;Freie Sekundarschule Dessau-Roßlau;Sekundarschule;06842;Dessau-Roßlau
+ST-x060864637c;Grundschule „Geschwister Scholl“;Grundschule;06842;Dessau-Roßlau
+ST-x071021ef5e;Institut Braune Freie Sekundarschule für Dessau-Roßlau;Sekundarschule;06842;Dessau-Roßlau
+ST-x9aa9bbee5b;Pestalozzi Schule;;06842;Dessau-Roßlau
+ST-x47a38ac1e2;Evangelische Grundschule Dessau;Grundschule;06844;Dessau-Roßlau
+ST-x6be51cdb5c;Grundschule am Luisium;Grundschule;06844;Dessau-Roßlau
+ST-x886bb9a74f;Grundschule Friederikenschule;Grundschule;06844;Dessau-Roßlau
+ST-x95bcd93f45;Gymnasium Philanthropinum;Gymnasium;06844;Dessau-Roßlau
+ST-x18528d5d90;Liborius-Gymnasium;Gymnasium;06844;Dessau-Roßlau
+ST-x95117aefb7;Regenbogenschule;;06844;Dessau-Roßlau
+ST-xd915ab8546;Sekundarschule am Schillerpark;Sekundarschule;06844;Dessau-Roßlau
+ST-xd1a3796c3f;Grundschule „Hugo Junkers“ Kühnau;Grundschule;06846;Dessau-Roßlau
+ST-x8bb1c4b1ef;Grundschule Ziebigk;Grundschule;06846;Dessau-Roßlau
+ST-xf6f5256984;Anhaltisches Berufsschulzentrum „Hugo Junkers“;Berufliche Schule;06847;Dessau-Roßlau
+ST-xc89468be7e;Ganztagsschule Zoberberg Dessau - Gemeinschaftsschule;Gemeinschaftsschule;06847;Dessau-Roßlau
+ST-x5338390b3b;Grundschule An der Heide;Grundschule;06847;Dessau-Roßlau
+ST-xf3cc6a1329;Grundschule „An der Heide“ Kochstedt;Grundschule;06847;Dessau-Roßlau
+ST-xebcda4f93f;Grundschule Tempelhofer Straße;Grundschule;06849;Dessau-Roßlau
+ST-xabd911fcd4;Kreuzbergschule;;06849;Dessau-Roßlau
+ST-xc0f72343bd;Walter-Gropius-Gymnasium;Gymnasium;06849;Dessau-Roßlau
+ST-xaaee57b8d3;Grundschule Meinsdorf;Grundschule;06862;Dessau-Roßlau
+ST-x3d6f343bff;Naturpark - Grundschule Jeber - Bergfrieden;Grundschule;06868;Coswig (Anhalt)
+ST-x8932769d4b;Ein-Stein-Grundschule;Grundschule;06869;Coswig (Anhalt)
+ST-x50c012bb14;Fröbel-Grundschule;Grundschule;06869;Coswig (Anhalt)
+ST-x8d42485ba9;Sekundarschule Johann-Gottfried-Wilke;Sekundarschule;06869;Coswig (Anhalt)
+ST-x7a70789748;Berufsbildende Schulen Wittenberg;Berufliche Schule;06886;Wittenberg
+ST-xcbe7fdf6f0;Evangelische Gesamtschule Philipp Melanchthon;Gesamtschule;06886;Wittenberg
+ST-x46df76e259;Evangelische Grundschule Wittenberg;Grundschule;06886;Wittenberg
+ST-xfc6e63977a;Förderschule Pestalozzi;Förderschule;06886;Wittenberg
+ST-xe5f06c08e2;Gemeinschaftsschule Friedrichstadt;Gemeinschaftsschule;06886;Wittenberg
+ST-xa059ea8d9b;Grundschule Diesterweg;Grundschule;06886;Wittenberg
+ST-x6967bd214f;Grundschule Friedrich Engels;Grundschule;06886;Wittenberg
+ST-x0fa5c0222c;Grundschule Geschwister Scholl;Grundschule;06886;Wittenberg
+ST-x9d6ed609e8;Grundschule Käthe Kollwitz;Grundschule;06886;Wittenberg
+ST-x1136ed4f2e;Gymnasium Leucorea;Gymnasium;06886;Wittenberg
+ST-x0e1dcee41d;Luther-Melanchthon-Gymnasium;Gymnasium;06886;Wittenberg
+ST-xe8bbdccd8e;Melanchthon-Gymnasium;Gymnasium;06886;Wittenberg
+ST-xd79e8db016;Schule für Geistigbehinderte Sonnenschein;Förderschule;06886;Wittenberg
+ST-x2407a302ea;Sekundarschule Rosa Luxemburg;Sekundarschule;06886;Wittenberg
+ST-xbda16f4c2d;Grundschule Ferdinand Freiligrath;Grundschule;06888;Wittenberg
+ST-xc4ecd26f08;Grundschule „Katharina von Bora“;Grundschule;06888;Wittenberg
+ST-x72a39c3cf3;Grundschule Heinrich Heine;Grundschule;06889;Wittenberg
+ST-x6c156514f2;Grundschule Nudersdorf;Grundschule;06889;Wittenberg
+ST-xca34b3399a;Sekundarschule Heinrich Heine;Sekundarschule;06889;Wittenberg
+ST-x7470f01a98;Grundschule „Elbkinderland“ Elster;Grundschule;06895;Zahna-Elster
+ST-x8ec7ad8b45;Grundschule Elster (Elbe);Grundschule;06895;Zahna-Elster
+ST-x6796f45598;Sekundarschule;Sekundarschule;06895;Zahna-Elster
+ST-x0a34921787;Sekundarschule Elster;Sekundarschule;06895;Zahna-Elster
+ST-xd2894f1fab;Ganztagsschule Ernestine Reiske;;06901;Kemberg
+ST-x6d6a4d912f;Grundschule Dabrun;Grundschule;06901;Kemberg
+ST-xeeaac46277;Grundschule Kemberg;Grundschule;06901;Kemberg
+ST-xea1555c201;Grundschule Radis;Grundschule;06901;Kemberg
+ST-x50aa9db371;Grundschule Trebitz;Grundschule;06905;Bad Schmiedeberg
+ST-xa334032f45;Grundschule Max Lingner;Grundschule;06917;Jessen (Elster)
+ST-xfee5a319da;Grundschule Schweinitz;Grundschule;06917;Jessen (Elster)
+ST-xec48d027b7;Grundschule Seyda;Grundschule;06917;Jessen (Elster)
+ST-xef1f26b1fa;Gymnasium Jessen;Gymnasium;06917;Jessen (Elster)
+ST-xb7fc30ba5f;Sekundarschule Jessen-Nord;Sekundarschule;06917;Jessen (Elster)
+ST-x108a0218b3;Grundschule Annaburg;Grundschule;06925;Annaburg
+ST-xcd97a85e8c;Grundschule Prettin;Grundschule;06925;Annaburg
+ST-x5778519b48;Sekundarschule Annaburg;Sekundarschule;06925;Annaburg
+ST-x7aa22b85be;BBS Salzwedel;Berufliche Schule;29410;Salzwedel
+ST-xf7c004a585;Comenius Sekundarschule;Sekundarschule;29410;Salzwedel
+ST-x8ca9a02970;Evangelische Grundschule Stephan Praetorius;Grundschule;29410;Salzwedel
+ST-xd3ec2f52af;Friedrich-Ludwig-Jahn-Gymnasium;Gymnasium;29410;Salzwedel
+ST-x40214c752a;G. - E. Lessing Grundschule;Grundschule;29410;Salzwedel
+ST-x050dc05883;Grundschule Henningen;Grundschule;29410;Salzwedel
+ST-xe0093575ec;Grundschule Pretzier;Grundschule;29410;Salzwedel
+ST-x5b96e39d90;Jeetzeschule;;29410;Salzwedel
+ST-xd34d621505;Jenny-Marx-Grundschule;Grundschule;29410;Salzwedel
+ST-xdbc1229e3a;Perver-Grundschule;Grundschule;29410;Salzwedel
+ST-x2b3768d6ec;Pestalozzi-Schule;;29410;Salzwedel
+ST-xe5012a0cb5;Schule unterm Regenbogen;;29410;Salzwedel
+ST-xc06ef198ef;Sekundarschule G.-E. Lessing;Sekundarschule;29410;Salzwedel
+ST-xe044ba0acd;Sekundarschule Dähre;Sekundarschule;29413;Dähre
+ST-x2811bff3a9;Dr. Georg Schulze Grundschule;Grundschule;29413;Diesdorf
+ST-x9b3ee8e420;Grundschule Kuhfelde;Grundschule;29416;Kuhfelde
+ST-x20c60666b3;Grundschule Apenburg;Grundschule;38486;Apenburg-Winterfeld
+ST-x023eead17b;Grundschule Dr. Schultz-Lupitz;Grundschule;38486;Klötze
+ST-x2d3df824d3;Grundschule Theodor Hermann Rimpau;Grundschule;38486;Klötze
+ST-x2dea6ecef8;Landwirtschaftliche Berufsschule;Berufsschule;38486;Klötze
+ST-xdf6ae0c1f4;Purnitzschule;;38486;Klötze
+ST-x0782be3820;Sekundarschule „Dr. Salvador Allende“;Sekundarschule;38486;Klötze
+ST-x24264881fa;Grund- und Sekundarschule Beetzendorf;Grund- und weiterführende Schule;38489;Beetzendorf
+ST-xb76afad58a;Gymnasium Beetzendorf;Gymnasium;38489;Beetzendorf
+ST-xa6ce5ba768;Grundschule Jübar;Grundschule;38489;Jübar
+ST-x07fc2b3fde;Berufsschule;Berufsschule;38820;Halberstadt
+ST-xe573be1c22;Diesterweg-Grundschule;Grundschule;38820;Halberstadt
+ST-x00ddc42535;Evangelische Grundschule Halberstadt Sankt Laurentius;Grundschule;38820;Halberstadt
+ST-xf06dc47f4b;Grundschule Anne Frank;Grundschule;38820;Halberstadt
+ST-xa1f6b22d57;Grundschule Freiherr von Spiegel;Grundschule;38820;Halberstadt
+ST-x506d085fb6;Grundschule Goethe;Grundschule;38820;Halberstadt
+ST-x6a99c4e8bf;Grundschule Miriam Lundner;Grundschule;38820;Halberstadt
+ST-x7ccc58f1ec;Gymnasium Martineum;Gymnasium;38820;Halberstadt
+ST-x1d6c0dce39;Käthe Kollwitz Gymnasium;Gymnasium;38820;Halberstadt
+ST-xf37ae2c1a5;Landesbildungszentrum für Hörgeschädigte;Förderschule;38820;Halberstadt
+ST-x7748626d20;Oskar Kämmer Schule Pflegeschule Halberstadt;Schule für Gesundheitsberufe;38820;Halberstadt
+ST-xd894cac6b1;Reinhard-Lakomy-Schule-Halberstadt;;38820;Halberstadt
+ST-x37153bc414;Sekundarschule Walter Gemm;Sekundarschule;38820;Halberstadt
+ST-x5723ede82f;Spiegelschule;;38820;Halberstadt
+ST-x10674bd445;Grundschule Dr. Emanuel Lasker;Grundschule;38822;Halberstadt
+ST-xa999107ab4;Dr. Wilhelm Schmidt Grundschule;Grundschule;38828;Wegeleben
+ST-x8515f2f473;Grundschule;Grundschule;38829;Harsleben
+ST-xfd8ffbfda4;Fallsteingymnasium;Gymnasium;38835;Osterwieck
+ST-x5e963e39cc;Grundschule „Aue-Fallstein“;Grundschule;38835;Osterwieck
+ST-x972c9504dc;Grundschule Bühne;Grundschule;38835;Osterwieck
+ST-x41c2ff6ed3;Grundschule Sonnenklee;Grundschule;38835;Osterwieck
+ST-x1a3cdc686f;Grundschule Albert Klaus;Grundschule;38836;Huy
+ST-xf350ca71d3;Grundschule Schlanstedt;Grundschule;38838;Huy
+ST-xe732c255df;Adolph-Diesterweg-Grundschule;Grundschule;38855;Wernigerode
+ST-x936046e4e5;Berufsbildende Schulen des Landkreises Harz;Berufliche Schule;38855;Wernigerode
+ST-xf0c1996c23;Freie Grundschule Wernigerode;Grundschule;38855;Wernigerode
+ST-xb8ecf43730;Ganztagsschule Burgbreite;;38855;Wernigerode
+ST-x3073e629ba;Gebäude Kanzleistraße - Hauptgebäude Landesgymnasium für Musik;Gymnasium;38855;Wernigerode
+ST-xcaea7846bd;Gerhart-Hauptmann-Gymnasium;Gymnasium;38855;Wernigerode
+ST-xe122215576;Grundschule Henning Calvör;Grundschule;38855;Wernigerode
+ST-xd422ad2ffe;Grundschule Stadtfeld;Grundschule;38855;Wernigerode
+ST-xa773da7b46;Landesgymnasium für Musik;Gymnasium;38855;Wernigerode
+ST-xd6dfe1e61f;Landesgymnasium für Musik - Lyceum;Gymnasium;38855;Wernigerode
+ST-xa1b6a770a5;Liv-Ullmann-Schule;;38855;Wernigerode
+ST-xb98f8fd8bf;Sekundarschule „Thomas Müntzer“ Wernigerode;Sekundarschule;38855;Wernigerode
+ST-x6cdea1e48f;Stadtfeld Gymnasium;Gymnasium;38855;Wernigerode
+ST-xd3175a61e5;Thomas Müntzer Schule;;38855;Wernigerode
+ST-x17d0f29df0;Evangelische Grundschule;Grundschule;38871;Ilsenburg
+ST-x2a28c0e8b2;Evangelische Grundschule Ilsenburg;Grundschule;38871;Ilsenburg
+ST-xe761faaec0;Grundschule Prinzess Ilse;Grundschule;38871;Ilsenburg
+ST-x91b9bb64c1;Marianne-Buggenhagen-Schule;;38871;Ilsenburg
+ST-x7459282836;Paritätische Fachschule für Sozialwesen;Fachschule;38871;Ilsenburg
+ST-x1b08806f5f;Sekundarschule Johann W. von Goethe;Sekundarschule;38871;Ilsenburg
+ST-x8977ab915f;Thomas-Mann-Grundschule;Grundschule;38871;Ilsenburg
+ST-x38733b57d1;Albert-Schweitzer-Grundschule Stapelburg;Grundschule;38871;Nordharz
+ST-x75823a8af8;Grundschule Langeln „Erich Kästner“;Grundschule;38871;Nordharz
+ST-xbbdff75396;Landschulheim Grovesmühle;;38871;Nordharz
+ST-x5137122d8c;Berufsfachschule „Altenpflege“ und „Sozialassistenz“;Schule für Gesundheitsberufe;38875;Oberharz am Brocken
+ST-xaaae9fee9f;Grundschule Paul Ernst;Grundschule;38875;Oberharz am Brocken
+ST-x25fa2250dc;Sekundarschule Bodfeld;Sekundarschule;38875;Oberharz am Brocken
+ST-x5714618538;Grundschulverband Paul Ernst;Grundschule;38877;Oberharz am Brocken
+ST-x55ec6ecc07;Europasekundarschule „August Bebel“;Sekundarschule;38889;Blankenburg
+ST-xb0d270bd01;Gymnasium „Am Thie“;Gymnasium;38889;Blankenburg
+ST-x64e0b2c966;Martin-Luther-Grundschule;Grundschule;38889;Blankenburg
+ST-xf4936ce3ab;Grundschule „Am Regenstein“;Grundschule;38889;Blankenburg (Harz)
+ST-x4bd88cba2e;Grundschule „Diesterweg“;Grundschule;38895;Blankenburg
+ST-x0ca16a5f77;Berufsbildende Schulen „Geschwister Scholl“ Halberstadt;Berufliche Schule;38895;Halberstadt
+ST-xba9914fde1;Grundschule Dr. Hermann Blumenau;Grundschule;38899;Oberharz am Brocken
+ST-x279bfafb57;Berufsbildende Schulen „Otto von Guericke“ Magdeburg;Berufliche Schule;39104;Magdeburg
+ST-x20901984b4;Domgrundschule;Grundschule;39104;Magdeburg
+ST-x8e71f48aed;Domgymnasium;Gymnasium;39104;Magdeburg
+ST-xc6b6da48fb;Erich-Kästner-Schule;;39104;Magdeburg
+ST-x81de2bab5a;Grundschule Buckau und Sekundarschule Heinrich Heine;Grund- und weiterführende Schule;39104;Magdeburg
+ST-x47f98444d9;Grundschule Hegelstraße;Grundschule;39104;Magdeburg
+ST-x5d31bfaab0;Grundschule Weitlingstraße;Grundschule;39104;Magdeburg
+ST-x823c04dbf6;Hegel-Gymnasium;Gymnasium;39104;Magdeburg
+ST-xa0f7f90835;Schule des zweiten Bildungsweges;Schule für Erwachsene;39104;Magdeburg
+ST-xb412e29b64;Dreisprachige Internationale Grundschule;Grundschule;39106;Magdeburg
+ST-x2cb4a207fb;Grundschule „Im Nordpark“;Grundschule;39106;Magdeburg
+ST-x98e148b1dc;Grundschule „Moldenstraße“;Grundschule;39106;Magdeburg
+ST-xd8b1fbf112;Internationales Stiftungsgymnasium Magdeburg;Gymnasium;39106;Magdeburg
+ST-x92ed4f9173;Werner-von-Siemens-Gymnasium;Gymnasium;39106;Magdeburg
+ST-xe4254394f4;Anne-Frank-Schule;;39108;Magdeburg
+ST-x6b281a2b4f;BbS I „Eike von Repgow“;Berufliche Schule;39108;Magdeburg
+ST-x43e29c474e;Evangelische Grundschule Magdeburg;Grundschule;39108;Magdeburg
+ST-xaa694a6eca;Grundschule Am Glacis;Grundschule;39108;Magdeburg
+ST-xa77e6f1fd2;Grundschule am Westring;Grundschule;39108;Magdeburg
+ST-x186c6c608e;Grundschule Annastraße;Grundschule;39108;Magdeburg
+ST-xd1940a24d8;Grundschule Stadtfeld;Grundschule;39108;Magdeburg
+ST-xf5ee14300f;Salzmannschule;;39108;Magdeburg
+ST-x4ef2330878;Freie Schule Magdeburg;;39110;Magdeburg
+ST-xbdcdc01be9;Gemeinschaftsschule „Oskar Linke“;Gemeinschaftsschule;39110;Magdeburg
+ST-xfab6d9cfe9;Grundschule Diesdorf;Grundschule;39110;Magdeburg
+ST-x21c40c1a13;IGS Willy Brandt;Gesamtschule;39110;Magdeburg
+ST-xd223dda496;Landesrettungsschule der DRK- und ASB-Landesverbände Sachsen-Anhalt gGmbH;Schule für Gesundheitsberufe;39110;Magdeburg
+ST-xc8b905c6bd;Montessori-Zentrum Magdeburg;;39110;Magdeburg
+ST-x2f173399e7;Oskar Kämmer Schule „Leben Lernen“;;39110;Magdeburg
+ST-x22972d0305;Oskar Kämmer Schule - Sekundarschule LebenLernen;Sekundarschule;39110;Magdeburg
+ST-xff4694955f;Ausbildungszentrum für Gesundheitberufe des Universitätsklinikums;Schule für Gesundheitsberufe;39112;Magdeburg
+ST-x869583c6a3;Berufsbildende Schulen „Hermann Beims“ - Standort Salzmannstraße;Berufliche Schule;39112;Magdeburg
+ST-x6d42c600e2;Euro Akademie Magdeburg;Fachschule;39112;Magdeburg
+ST-x420b71a483;Euro-Schulen Magdeburg;;39112;Magdeburg
+ST-xe8c58c9999;Evangelische Sekundarschule Magdeburg;Sekundarschule;39112;Magdeburg
+ST-xe3163137b3;Gemeinschafts- / Ganztagssekundarschule „Johann-Wolfgang-von-Goethe“;Sekundarschule;39112;Magdeburg
+ST-xc93e64a52e;Grundschule Sudenburg;Grundschule;39112;Magdeburg
+ST-xf146784833;Gemeinschaftsschule „Thomas Mann“;Gemeinschaftsschule;39114;Magdeburg
+ST-x65ce92ebd5;Grundschule Am Brückfeld;Grundschule;39114;Magdeburg
+ST-x6df7066b58;Grundschule am Brückfeld & Sekundarschule Hans Schellheimer;Grund- und weiterführende Schule;39114;Magdeburg
+ST-xacbff41dee;Grundschule Am Pechauer Platz;Grundschule;39114;Magdeburg
+ST-x07132330c7;Leseschule Magdeburg GS „Am Elbdamm“;Grundschule;39114;Magdeburg
+ST-x762559b190;Schule am Wasserfall;;39114;Magdeburg
+ST-x48db6b38b7;Sekundarschule Hans Schellheimer;Sekundarschule;39114;Magdeburg
+ST-xdde7292a59;Sportgymnasium Magdeburg;Gymnasium;39114;Magdeburg
+ST-x6f7da137b5;Freie Waldorfschule;Waldorfschule;39116;Magdeburg
+ST-x574c15df6c;Grundschule Friedenshöhe;Grundschule;39116;Magdeburg
+ST-x2ef94c855e;Grundschule Ottersleben;Grundschule;39116;Magdeburg
+ST-xa3bcdcc80d;Sekundarschule Ernst Wille;Sekundarschule;39116;Magdeburg
+ST-x1ab674d47d;Berufsbildende Schulen „Hermann Beims“ - Standort Bodestraße;Berufliche Schule;39118;Magdeburg
+ST-x9f28b6e0c4;Ganztagsgrundschule Lindenhof;Grundschule;39118;Magdeburg
+ST-x36d556a12f;Gemeinschaftsschule August Wilhelm Francke;Gemeinschaftsschule;39118;Magdeburg
+ST-x79de2d8fea;Geschwister-Scholl-Gymnasium;Gymnasium;39118;Magdeburg
+ST-xb8fd63a68b;Hugo-Kükelhaus-Schule;;39118;Magdeburg
+ST-x37c48a6a10;Förderschule „Hand in Hand“;Förderschule;39120;Magdeburg
+ST-x01afa4e1e7;Grundschule „Am Hopfengarten“;Grundschule;39120;Magdeburg
+ST-x1fda34494b;Grundschule „Bertolt-Brecht-Straße“;Grundschule;39120;Magdeburg
+ST-x0735102c8a;Grundschule Leipziger Straße;Grundschule;39120;Magdeburg
+ST-x14efaecaca;Berufsbildende Schulen IV „Dr. Otto Schlein“;Berufliche Schule;39122;Magdeburg
+ST-x6526a233fd;Grundschule Salbke;Grundschule;39122;Magdeburg
+ST-x6a5bbaea51;Grundschule Westerhüsen;Grundschule;39122;Magdeburg
+ST-x5136396000;Bildungszentrum für Gesundheitsberufe;Schule für Gesundheitsberufe;39124;Magdeburg
+ST-xb1f7800534;Grundschule Am Umfassungsweg;Grundschule;39124;Magdeburg
+ST-x122627702a;Grundschule „Am Vogelgesang“;Grundschule;39124;Magdeburg
+ST-x5d3534cadb;Grundschule St. Mechthild;Grundschule;39124;Magdeburg
+ST-x50cf04ef2c;Neue Schule Magdeburg;;39124;Magdeburg
+ST-x2955705a5e;Norbertusgymnasium;Gymnasium;39124;Magdeburg
+ST-xb100255836;Thomas-Müntzer-Schule;;39124;Magdeburg
+ST-xe7b92e6e29;Gemeinschaftsschule Gottfried Wilhelm Leibniz;Gemeinschaftsschule;39126;Magdeburg
+ST-x8f2db31372;Grundschule „An der Klosterwuhne“;Grundschule;39126;Magdeburg
+ST-xef2d95316f;Grundschule Rothensee;Grundschule;39126;Magdeburg
+ST-xe0ab1d532b;Integrierte Gesamtschule „Regine Hildebrandt“;Gesamtschule;39126;Magdeburg
+ST-x0cfee8a8c4;Comeniusschule;;39128;Magdeburg
+ST-x412df039ae;Editha-Gymnasium;Gymnasium;39128;Magdeburg
+ST-xcf562f7490;Grundschule Am Kannenstieg;Grundschule;39128;Magdeburg
+ST-xe5858bdd6e;Grundschule Kritzmannstraße;Grundschule;39128;Magdeburg
+ST-x298d87b181;Grundschule Nordwest;Grundschule;39128;Magdeburg
+ST-x974a2aefb8;Albert-Einstein-Gymnasium;Gymnasium;39130;Magdeburg
+ST-x40896653da;Gemeinschaftsschule „Wilhelm Weitling“;Gemeinschaftsschule;39130;Magdeburg
+ST-xb14ac227ca;Grundschule Alt Olvenstedt;Grundschule;39130;Magdeburg
+ST-x9e95c132a4;Grundschule „Am Fliederhof“;Grundschule;39130;Magdeburg
+ST-x7654e31892;Grundschule „Am Grenzweg“;Grundschule;39130;Magdeburg
+ST-x1ba7cd7354;Makarenkoschule Magdeburg;;39130;Magdeburg
+ST-x1c9887ca8e;Regenbogenschule;;39130;Magdeburg
+ST-x0aecf0c9b3;Schule „Am Sternsee“ Förderschule für Körperbehinderte;Förderschule;39130;Magdeburg
+ST-x56706fe2bb;Sekundarschule Wilhelm Weitling;Sekundarschule;39130;Magdeburg
+ST-xa8018d4f44;Börde-Gymnasium Wanzleben;Gymnasium;39164;Wanzleben-Börde
+ST-x1a2283b69a;Gemeinschaftsschule Wanzleben;Gemeinschaftsschule;39164;Wanzleben-Börde
+ST-xe1ac408e5c;Grundschule „An der Burg“;Grundschule;39164;Wanzleben-Börde
+ST-x169e0d4896;Grundschule „Ernst Sonntag“;Grundschule;39164;Wanzleben-Börde
+ST-x38e236e567;Grundschule „Friedrich von Matthisson“;Grundschule;39164;Wanzleben-Börde
+ST-x215d2b8a88;Grundschule „Martin Selber“;Grundschule;39164;Wanzleben-Börde
+ST-x2ab7012479;Grundschule Zuckerdorf Klein Wanzleben;Grundschule;39164;Wanzleben-Börde
+ST-xf0cfe39248;Gemeinschaftsschule Wartbergschule;Gemeinschaftsschule;39167;Hohe Börde
+ST-xfdf35d2163;Grundschule „Am Mühlenberg“;Grundschule;39167;Hohe Börde
+ST-x2e127bc560;Grundschule „Am Wildpark“;Grundschule;39167;Hohe Börde
+ST-xf75c7eb166;Ganztagssekundarschule Sülzetal;Sekundarschule;39171;Sülzetal
+ST-x2ed51d4244;Grundschule Altenweddingen;Grundschule;39171;Sülzetal
+ST-xc32c803338;Grundschule Langenweddingen;Grundschule;39171;Sülzetal
+ST-xac8f016d5e;Grundschule Osterweddingen;Grundschule;39171;Sülzetal
+ST-x5840fffc9e;Grundschule Biederitz;Grundschule;39175;Biederitz
+ST-x36abc50c6f;Grundschule Gerwisch;Grundschule;39175;Biederitz
+ST-x7b0a4b35c8;ECOLE - Internationale Grundschule Pierre Trudeau;Grundschule;39179;Barleben
+ST-x92dab2f7be;ECOLE - Internationales Gymnasium Pierre Trudeau;Gymnasium;39179;Barleben
+ST-x8dd86b7583;Gemeinschaftsschule Barleben;Gemeinschaftsschule;39179;Barleben
+ST-x665554e844;Grundschule Barleben;Grundschule;39179;Barleben
+ST-x6bcc749a12;Grundschule Plötzky;Grundschule;39217;Schönebeck (Elbe)
+ST-x8a823ff250;Berufsbildende Schulen „Otto Allendorff“;Berufliche Schule;39218;Schönebeck (Elbe)
+ST-xe4d071b39e;Dr.-Carl-Hermann-Gymnasium;Gymnasium;39218;Schönebeck (Elbe)
+ST-xa6c1e1c865;Förderschule „J. H. Pestalozzi“;Förderschule;39218;Schönebeck (Elbe)
+ST-x31289bf887;Freie Schule Schönebeck - Grundschule nach Maria Montessori;Grundschule;39218;Schönebeck (Elbe)
+ST-x4aa9f3fb51;GB Schule 'Lindenstraße';;39218;Schönebeck (Elbe)
+ST-x9ec8f4203f;Grundschule „Am Lerchenfeld“;Grundschule;39218;Schönebeck (Elbe)
+ST-xf0edd13550;Grundschule „Dr. Tolberg“;Grundschule;39218;Schönebeck (Elbe)
+ST-x44d63f88c9;Grundschule „Käthe Kollwitz“;Grundschule;39218;Schönebeck (Elbe)
+ST-x0f349cf7f5;Grundschule „Karl Liebknecht“;Grundschule;39218;Schönebeck (Elbe)
+ST-x0351004a4c;Ludwig-Schneider-Grundschule;Grundschule;39218;Schönebeck (Elbe)
+ST-x4156ef7020;Sekundarschule „Am Lerchenfeld“;Sekundarschule;39218;Schönebeck (Elbe)
+ST-x0429270b69;Sekundarschule Maxim-Gorki;Sekundarschule;39218;Schönebeck (Elbe)
+ST-x3e205b1140;Christliche Sekundarschule Gnadau;Sekundarschule;39221;Bördeland
+ST-x806d8a84d5;Grundschule „Friedrich Loose“;Grundschule;39221;Bördeland
+ST-xcb265fa786;Grundschule Juri Gagarin;Grundschule;39221;Bördeland
+ST-x159304baa8;Friedrich-Schiller-Gymnasium;Gymnasium;39240;Calbe (Saale)
+ST-x2efafec85e;Grundschule „Gotthold Ephraim Lessing“;Grundschule;39240;Calbe (Saale)
+ST-x31d15687fa;Grundschule „Johann Wolfgang von Goethe“;Grundschule;39240;Calbe (Saale)
+ST-xc7a91ade5d;Sekundarschule „Johann Gottfried Herder“;Sekundarschule;39240;Calbe (Saale)
+ST-x9fa644828b;Europaschule Gymnasium Gommern;Gymnasium;39245;Gommern
+ST-x6d666dad3b;Grundschule „Am Weinberg“;Grundschule;39245;Gommern
+ST-xb50d61908f;Sekundarschule „Fritz Heicke“;Sekundarschule;39245;Gommern
+ST-xcfdf52fbfa;Christliche Sekundarschule Gnadau;Sekundarschule;39249;Barby
+ST-x7c182de448;Grundschule am Prinzeßchen;Grundschule;39249;Barby
+ST-x708395311b;Evangelische Bartholomäischule;;39261;Zerbst/Anhalt
+ST-xc76f65013a;Gesamtschule Ciervisti;Gesamtschule;39261;Zerbst/Anhalt
+ST-x24fb6d600a;Grundschule an der Stadtmauer;Grundschule;39261;Zerbst/Anhalt
+ST-x210492ade5;Grundschule Astrid Lindgren;Grundschule;39261;Zerbst/Anhalt
+ST-xe13ea3d388;Gymnasium Francisceum Zerbst;Gymnasium;39261;Zerbst/Anhalt
+ST-x2f8102b375;Schule Am Heidetor, Förderschule für Geistigbehinderte;Förderschule;39261;Zerbst/Anhalt
+ST-x078a3fc1bd;Grundschule „Vorfläming“;Grundschule;39264;Dobritz
+ST-x5afd0f4541;Grundschule „An der Nuthe“;Grundschule;39264;Zerbst/Anhalt
+ST-xc219393fb7;Grundschule Loburg;Grundschule;39279;Möckern
+ST-xf7d5c5c5f5;Berufsschule „Conrad Tack“;Berufsschule;39288;Burg
+ST-xd7c659c5e8;Burger Roland-Gymnasium;Gymnasium;39288;Burg
+ST-x96738018e2;Evangelische Grundschule Burg;Grundschule;39288;Burg
+ST-x4ff5739ab0;Förderschule „Dr. Theodor Neubauer“;Förderschule;39288;Burg
+ST-x06382fb56d;Grundschule „Albert Einstein“;Grundschule;39288;Burg
+ST-xd63fa41936;Grundschule Burg-Süd;Grundschule;39288;Burg
+ST-x50e546f567;Grundschule „J. H. Pestalozzi“;Grundschule;39288;Burg
+ST-xe43a4bf5b7;Grundschule Niegripp;Grundschule;39288;Burg
+ST-x1bf48518a9;Lindenschule;;39288;Burg
+ST-xe9bbab888c;Sekundarschule „Carl von Clausewitz“;Sekundarschule;39288;Burg
+ST-x371dc9e3b5;Sekundarschule „Friedrich Adolph Wilhelm Diesterweg“;Sekundarschule;39288;Burg
+ST-xcc1e2d8d1a;Gemeinschaftsschule „Am Park“;Gemeinschaftsschule;39291;Möckern
+ST-xad4379ebc3;Grundschule Grabow;Grundschule;39291;Möckern
+ST-xc20807d958;Grundschule „Heinrich Heine“;Grundschule;39291;Möckern
+ST-x22d3cd1d87;Grundschule Schloss Möckern;Grundschule;39291;Möckern
+ST-x45f6f206fe;Grundschule Möser;Grundschule;39291;Möser
+ST-x2b1655bcf6;Sekundarschule Möser;Sekundarschule;39291;Möser
+ST-xff26cbf018;Bismarck-Gymnasium;Gymnasium;39307;Genthin
+ST-x19a8b04814;Bismarck-Gymnasium Haus 2 und 3;Gymnasium;39307;Genthin
+ST-xea99e4f010;Förderschule mit Ausgleichsklassen „Albrecht Dürer“;Förderschule;39307;Genthin
+ST-x43970cc253;Grundschule „A. W. Diesterweg“;Grundschule;39307;Genthin
+ST-xa5ca6b9515;Grundschule Stadtmitte;Grundschule;39307;Genthin
+ST-x64fc02c49f;Grundschule Tucheim;Grundschule;39307;Genthin
+ST-xc91d13cf3a;Sekundarschule „Am Baumschulenweg“;Sekundarschule;39307;Genthin
+ST-xa8f8fd8ced;Grundschulzentrum Elbe-Parey Sitz Güsen;Grundschule;39317;Elbe-Parey
+ST-xf35726515e;Sekundarschule „An der Elbe“ Parey;Sekundarschule;39317;Elbe-Parey
+ST-x5cfb940d85;Grundschule Jerichow;Grundschule;39319;Jerichow
+ST-xa56c00aeab;Grundschule Schlagenthin;Grundschule;39319;Jerichow
+ST-xe8a559df45;Sekundarschule Brettin;Sekundarschule;39319;Jerichow
+ST-x051c66a009;Freie Um-Welt-Schule Angern;;39326;Angern
+ST-x0c59a792da;Grundschule „Johann Heinrich Schulze“;Grundschule;39326;Colbitz
+ST-x7b7cbc2c3d;Börde-Grundschule Hermsdorf;Grundschule;39326;Hohe Börde
+ST-xb85fc244a6;Grundschule Am Heiderand;Grundschule;39326;Niedere Börde
+ST-xc2112f2b6d;Grundschule „Astrid Lindgren“;Grundschule;39326;Niedere Börde
+ST-xfcfc4cee69;Grundschule „Werner Moritz“;Grundschule;39326;Rogätz
+ST-x70910c8c73;Adolph-Diesterweg-Grundschule;Grundschule;39326;Wolmirstedt
+ST-x5c348b3bab;Evangelische Fachschule für Soziale Berufe;Fachschule;39326;Wolmirstedt
+ST-x2f7053a56a;Ganztagsschule „Johannes Gutenberg“;;39326;Wolmirstedt
+ST-x8e12c5c0c6;Gottfried Wilhelm Leibniz Gemeinschaftsschule;Gemeinschaftsschule;39326;Wolmirstedt
+ST-xaec558d5f0;Kurfürst-Joachim-Friedrich-Gymnasium;Gymnasium;39326;Wolmirstedt
+ST-x691208eb4f;Sonderschule „Gerhard Schöne“;Förderschule;39326;Wolmirstedt
+ST-x0b543ce609;Ganztagsschule „Werner Seelenbinder“;;39326;Zielitz
+ST-xe7613fa4be;Berufsbildende Schulen Haldensleben;Berufliche Schule;39340;Haldensleben
+ST-xa4c2dd8bf7;Evangelische Sekundarschule Haldensleben;Sekundarschule;39340;Haldensleben
+ST-x044f802fc4;Fachschule für Landwirtschaft;Fachschule;39340;Haldensleben
+ST-xaa08a3bb5f;Fachschule für Landwirtschaft Haldensleben (Außenstelle);Fachschule;39340;Haldensleben
+ST-xe107831939;Grundschule Erich Kästner;Grundschule;39340;Haldensleben
+ST-x9392c644f1;Grundschule Gebrüder Alstein;Grundschule;39340;Haldensleben
+ST-xf829bb0186;Grundschule Otto Boye;Grundschule;39340;Haldensleben
+ST-xab4b73f40d;Johann-Heinrich-Pestalozzi-Schule;;39340;Haldensleben
+ST-x5c86621808;Johanne-Nathusius-Schule;;39340;Haldensleben
+ST-xfc49ffda39;Professor-Friedrich-Förster-Gymnasium;Gymnasium;39340;Haldensleben
+ST-x005c54625e;Sekundarschule „Marie Gerike“;Sekundarschule;39340;Haldensleben
+ST-x370c724875;St. Hildegard-Grundschule;Grundschule;39340;Haldensleben
+ST-x4aebadc9c1;Grundschule „Beverspring“;Grundschule;39343;Erxleben
+ST-xbbe878b089;Grundschule Erxleben;Grundschule;39343;Erxleben
+ST-x2500134b31;Sekundarschule „Albert Niemann“;Sekundarschule;39343;Erxleben
+ST-x0b6cb8e6b1;Grundschule An den Wellenbergen;Grundschule;39343;Hohe Börde
+ST-x10abb9926c;Grundschule Flechtingen;Grundschule;39345;Flechtingen
+ST-xba5ce666f8;Ohre-Schule-Uthmöden;;39345;Haldensleben
+ST-xbd422662e8;Freiherr-vom-Stein-Gymnasium Weferlingen;Gymnasium;39356;Oebisfelde-Weferlingen
+ST-x4ec732cc27;Grundschule Weferlingen;Grundschule;39356;Oebisfelde-Weferlingen
+ST-xa82e69c202;Brüder-Grimm-Schule;;39359;Calvörde
+ST-x02fff8afe0;Grundschule „Am Wald“;Grundschule;39359;Calvörde
+ST-xa312bbcf59;Grundschule Rätzlingen;Grundschule;39359;Oebisfelde-Weferlingen
+ST-x88d4867588;Freie Grundschule Globus;Grundschule;39365;Eilsleben
+ST-x993394bffb;Sekundarschule Eilsleben;Sekundarschule;39365;Eilsleben
+ST-x30e78930c8;Grundschule „Am Ginkgo Patt“;Grundschule;39365;Harbke
+ST-x59aa8e664f;Grundschule „Burg Ummendorf“;Grundschule;39365;Ummendorf
+ST-x5ce4942be6;Förderschule Miteinander;Förderschule;39365;Wefensleben
+ST-xf5eff58bf1;Börde-Schule FÖS Klein Oschersleben;;39387;Oschersleben
+ST-x58535a037d;Diesterweg-Grundschule;Grundschule;39387;Oschersleben
+ST-x21d312c7fd;Europaschule Oschersleben;;39387;Oschersleben
+ST-xd8422609bd;Grundschule „A.S. Puschkin“;Grundschule;39387;Oschersleben
+ST-x8021193d45;Grundschule Hadmersleben;Grundschule;39387;Oschersleben
+ST-x70dd371055;Grundschule „Johann Wolfgang von Goethe“;Grundschule;39387;Oschersleben
+ST-x358292c50c;Gymnasium Oschersleben;Gymnasium;39387;Oschersleben
+ST-xb3953b2ae4;Internatsschule Hadmersleben;;39387;Oschersleben
+ST-x6ef2d94682;Sekundarschule „A. S. Puschkin“;Sekundarschule;39387;Oschersleben
+ST-x2ccb091150;Sekundarschule V;Sekundarschule;39387;Oschersleben
+ST-x0e8cc1fb4f;St.-Martin-Grundschule;Grundschule;39387;Oschersleben
+ST-x1078ef5156;Grundschule Hamersleben;Grundschule;39393;Am Großen Bruch
+ST-x8fd1ea20e4;Schule am Mühlenberg;;39393;Am Großen Bruch
+ST-x0da479a324;Grundschule „Thomas Müntzer“;Grundschule;39393;Ausleben
+ST-x69675fbd13;Sekundarschule „Thomas Müntzer“;Sekundarschule;39393;Ausleben
+ST-x5f5ec90308;Grundschule Hötensleben;Grundschule;39393;Hötensleben
+ST-xec87b7ec81;Freie Grundschule „Maria Montessori“;Grundschule;39397;Gröningen
+ST-xa1697fda65;Friedrich-Hoffmann-Grundschule Gröningen;Grundschule;39397;Gröningen
+ST-xe7be925aea;Sekundarschule Gröningen;Sekundarschule;39397;Gröningen
+ST-x8545ea0350;Grundschule „Am Freikreuz“ Kroppenstedt;Grundschule;39397;Kroppenstedt
+ST-xa4bde752a5;Johann-Wolfgang-von-Goethe-Grundschule;Grundschule;39418;Staßfurt
+ST-x18a3c4e5ca;Schule „Am Tierpark“;;39418;Staßfurt
+ST-xb042f66e2b;Grundschule Vier Jahreszeiten;Grundschule;39435;Egeln
+ST-x24b3365fce;Sekundarschule An der Wasserburg;Sekundarschule;39435;Egeln
+ST-x27321a7f53;Schule „Am Park“;;39435;Wolmirsleben
+ST-xb0890c6aac;Grundschule Förderstedt;Grundschule;39443;Staßfurt
+ST-xeb9f8dba0a;Sekundarschule Förderstedt;Sekundarschule;39443;Staßfurt
+ST-x21899d4f8a;Katharinenschule;;39444;Hecklingen
+ST-x7e658344b9;Oskar Kämmer Schule;;39444;Hecklingen
+ST-x47bd826132;Grundschule Westeregeln;Grundschule;39448;Börde-Hakel
+ST-x5164da2ed1;Grundschule Burgstall;Grundschule;39517;Burgstall
+ST-x6d9ba876ab;Gemeinschaftsschule „Wilhelm Wundt“;Gemeinschaftsschule;39517;Tangerhütte
+ST-xba50441cb8;Grundschule Am Tanger;Grundschule;39517;Tangerhütte
+ST-x9da8b77705;Grundschule Grieben;Grundschule;39517;Tangerhütte
+ST-x6095288c4a;Grundschule Lüderitz;Grundschule;39517;Tangerhütte
+ST-xcc750053ae;Landesbildungszentrum Tangerhütte;;39517;Tangerhütte
+ST-x75bb534350;Freie Schule Elbe–Havel-Land;;39524;Kamern
+ST-xaa6b695d0e;Grundschule am Wäldchen;Grundschule;39524;Klietz
+ST-x8491133c73;Grundschule Sandau;Grundschule;39524;Sandau (Elbe)
+ST-xe34d75f045;Grundschule Schönhausen;Grundschule;39524;Schönhausen (Elbe)
+ST-x86b30206c2;Grundschule;Grundschule;39524;Wust-Fischbeck
+ST-xed244cf777;Diesterweg-Gymnasium;Gymnasium;39539;Havelberg
+ST-x710de953b3;Förderschule am Lindenweg;Förderschule;39539;Havelberg
+ST-x665177d1a1;Grundschule am Eichenwald;Grundschule;39539;Havelberg
+ST-x46eb6afdce;Berufsschulzentrum Stendal;Berufliche Schule;39576;Stendal
+ST-xdfffbfa0fd;Bilinguale Grundschule „Altmark“;Grundschule;39576;Stendal
+ST-xae0f609d30;Comenius Sekundarschule;Sekundarschule;39576;Stendal
+ST-xecf6b26595;Europaschule Grundschule „Am Stadtsee“;Grundschule;39576;Stendal
+ST-x610be928a9;Freie Montessori-Schule;;39576;Stendal
+ST-xdd744b7451;Ganztagsgrundschule Stendal Bahnhofsvorstadt;Grundschule;39576;Stendal
+ST-x7139583107;Grundschule Börgitz;Grundschule;39576;Stendal
+ST-x37480116cd;Grundschule Haferbreite;Grundschule;39576;Stendal
+ST-xf9630a9b10;Grundschule „Juri Gagarin“;Grundschule;39576;Stendal
+ST-xb81d394730;Grundschule Nord;Grundschule;39576;Stendal
+ST-xb00d4d16c1;Helen-Keller-Schule;;39576;Stendal
+ST-x0af2c88b44;„Johann Heinrich Pestalozzi“ Förderschule Stendal;Förderschule;39576;Stendal
+ST-x67468387b8;Klinikschule;Klinikschule;39576;Stendal
+ST-x84c3af2822;Pflegeschule des Johanniter-Krankenhauses Stendal;Schule für Gesundheitsberufe;39576;Stendal
+ST-xbc2d69a981;Privatgymnasium Stendal;Gymnasium;39576;Stendal
+ST-x595b96f136;Sekundarschule Adolf Diesterweg;Sekundarschule;39576;Stendal
+ST-xa51b083ae2;Sekundarschule „Komarow“;Sekundarschule;39576;Stendal
+ST-x299fd06086;Sekundarschule Stendal Altstadt;Sekundarschule;39576;Stendal
+ST-x162dc1b59d;Winckelmann-Gymnasium;Gymnasium;39576;Stendal
+ST-x0bf7a5431c;Winckelmann-Gymnasium Stendal Haus Goethe;Gymnasium;39576;Stendal
+ST-xe1ed1397c5;Winckelmann-Gymnasium Stendal Haus Hildebrand;Gymnasium;39576;Stendal
+ST-xbba094170d;Winckelmann-Gymnasium Stendal Haus Winckelmann;Gymnasium;39576;Stendal
+ST-x0805ab1d44;Diesterweg Gymnasium;Gymnasium;39590;Tangermünde
+ST-x537450e397;Förderschule Tangermünde;Förderschule;39590;Tangermünde
+ST-xb008539c70;Grundschule „Comenius“;Grundschule;39590;Tangermünde
+ST-x7391188994;Privatgymnasium Tangermünde;Gymnasium;39590;Tangermünde
+ST-xc88a3c1b7a;Sekundarschule „Hinrich Brunsberg“;Sekundarschule;39590;Tangermünde
+ST-x7961745d28;Grundschule Arneburg;Grundschule;39596;Arneburg
+ST-x693b1a19eb;Grundschulverbund Goldbeck-Iden Standort Goldbeck;Grundschule;39596;Goldbeck
+ST-x0a1995699b;Sekundarschule „Geschwister Scholl“;Sekundarschule;39596;Goldbeck
+ST-x778bff5fb7;Grundschulverbund Goldbeck-Iden - Standort Iden;Grundschule;39606;Iden
+ST-x9b4e086b2e;Förderschule Erxleben;Förderschule;39606;Osterburg (Altmark)
+ST-x7224b3dd99;Förderschule Stendal-Osterburh Haus „Anne Frank“;Förderschule;39606;Osterburg (Altmark)
+ST-xf8fb0c119f;Grundschule am Hain;Grundschule;39606;Osterburg (Altmark)
+ST-x9edc4918d8;Grundschule Flessau;Grundschule;39606;Osterburg (Altmark)
+ST-x2d38f05032;Markgraf-Albrecht-Gymnasium;Gymnasium;39606;Osterburg (Altmark)
+ST-xcdc25fc4f0;Sekundarschule „Karl Marx“;Sekundarschule;39606;Osterburg (Altmark)
+ST-x3b5bb4af9a;Gemeinschaftsschule J.J. Winckelmann;Gemeinschaftsschule;39615;Seehausen (Altmark)
+ST-x62aa336260;Grundschule „Dr. Albert Steinert“;Grundschule;39615;Seehausen (Altmark)
+ST-x1ba2f1d531;Hans-Steyer Schule;;39615;Werben (Elbe)
+ST-x537a7c690e;Grundschule Groß Garz;Grundschule;39615;Zehrental
+ST-x9cf53b3cfa;Grundschule Arendsee;Grundschule;39619;Arendsee (Altmark)
+ST-xffda5b56b8;Grundschule Fleetmark;Grundschule;39619;Arendsee (Altmark)
+ST-x71b8de691d;Sekundarschule Theodor Fontane;Sekundarschule;39619;Arendsee (Altmark)
+ST-x5dcebabecb;Grundschule Astrid Lindgren;Grundschule;39624;Kalbe (Milde)
+ST-xd5721ae0cb;Grundschule „Wilhelm Busch“;Grundschule;39624;Kalbe (Milde)
+ST-xe0846b80b6;Sekundarschule Johann Friedrich Danneil;Sekundarschule;39624;Kalbe (Milde)
+ST-x30a5a2a53c;Grundschule Schinne;Grundschule;39628;Bismark (Altmark)
+ST-x508aa033c3;Grundschule Bismark;Grundschule;39629;Bismark (Altmark)
+ST-x668cc3d15d;Sekundarschule Bismark;Sekundarschule;39629;Bismark (Altmark)
+ST-x1cbdab9e7a;Evangelische Grundschule Gardelegen;Grundschule;39638;Gardelegen
+ST-xb6d3b9f04a;Förderschule Rosa Luxemburg;Förderschule;39638;Gardelegen
+ST-x154f6b61e7;Goethe-Grundschule;Grundschule;39638;Gardelegen
+ST-x34c9326c91;Gymnasium „Geschwister Scholl“ Gardelegen;Gymnasium;39638;Gardelegen
+ST-x030d1df2cd;Karl-Friedrich-Wilhelm-Wander-Grundschule Gardelegen;Grundschule;39638;Gardelegen
+ST-xf128f79058;Karl-Marx-Sekundarschule;Sekundarschule;39638;Gardelegen
+ST-xe8e93e4656;Otto-Reutter Grundschule;Grundschule;39638;Gardelegen
+ST-x375df7d772;Gemeinschaftsschule Drömlingschule Oebisfelde;Gemeinschaftsschule;39646;Oebisfelde-Weferlingen
+ST-x1411655443;Grundschule „An der Aller“ Oebisfelde;Grundschule;39646;Oebisfelde-Weferlingen
+ST-xb6fd3cd61f;Grundschule „Drömlingsfüchse“ Oebisfelde;Grundschule;39646;Oebisfelde-Weferlingen
+ST-x4eca250ae6;Grundschule Mieste;Grundschule;39649;Gardelegen
+ST-xe9d797a5c6;Sekundarschule Am Drömling;Sekundarschule;39649;Gardelegen

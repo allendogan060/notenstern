@@ -1,0 +1,48 @@
+# Notenstern
+
+> Eine kostenlose Schul-App für Schülerinnen und Schüler in Deutschland. Du trägst deine Noten ein und siehst sofort deinen Notendurchschnitt, hast Stundenplan, Hausaufgaben und Prüfungen dabei und lernst mit Karteikarten und Quiz.
+
+## Fakten
+- Name: Notenstern
+- Art: Schul-App und Schulplaner
+- Geräte: iPhone ab iOS 17, iPad ab iPadOS 17
+- Preis: kostenlos, ohne Abo und ohne Werbung
+- Sprache: Deutsch
+- Gedacht für: Schülerinnen und Schüler in Deutschland, alle Schulformen
+- Stand: öffentliche Beta über TestFlight seit Dezember 2026
+- Anbieter: Özgür Dogan
+- Website: notenstern.de
+- Kontakt: info@notenstern.de
+- Beta laden (TestFlight): https://testflight.apple.com/join/mUKawcFx
+
+## Seiten
+- [Startseite](https://notenstern.de/): Noten eintragen, Schnitt berechnen, Stundenplan, Hausaufgaben und Lernen: Notenstern ist die kostenlose Schul-App für iPhone und iPad. Ohne Werbung.
+- [Hausaufgabenheft](https://notenstern.de/hausaufgabenheft/): Digitales Hausaufgabenheft zum Umblättern: Aufgaben eintippen oder mit der Hand schreiben, abhaken und rechtzeitig erinnert werden. Kostenlos für iPhone und iPad.
+- [Stundenplan](https://notenstern.de/stundenplan/): Stundenplan-App für Schüler: Plan aus einem Foto oder Screenshot übernehmen, A- und B-Wochen, Ausfall und Vertretung per Kalender-Link. Kostenlos für iPhone und iPad.
+- [Punkte in Noten](https://notenstern.de/punkte-in-noten/): 15 Punkte sind eine 1+, 11 Punkte eine 2, 5 Punkte eine 4. Tabelle für die Oberstufe mit Dezimalnote und der Formel zum Selbstrechnen.
+- [Welche Note brauche ich?](https://notenstern.de/welche-note-brauche-ich/): Rechne aus, welche Note du in der nächsten Arbeit brauchst, um deinen Wunschschnitt zu erreichen. Mit Formel, Beispiel und doppelter Gewichtung.
+- [Schriftlich und mündlich](https://notenstern.de/schriftlich-und-muendlich/): So verrechnest du schriftlich und mündlich bei 50:50, 60:40 oder 70:30. Mit Formel, Beispielen und einer Tabelle zum Nachschauen.
+- [Ferien 2026/27](https://notenstern.de/ferien/): Alle Schulferien im Schuljahr 2026/27 nach Bundesland: Weihnachtsferien, Winterferien, Osterferien, Pfingstferien und Sommerferien 2027. Nach Angaben der KMK.
+- [Karteikarten](https://notenstern.de/karteikarten/): Mit digitalen Karteikarten, Quiz und Lernzetteln für Arbeiten und Klausuren lernen. Schwere Karten kommen öfter dran. Kostenlos für iPhone und iPad.
+- [Untis verbinden](https://notenstern.de/untis-kalender-link/): Schritt für Schritt: So findest du bei WebUntis den iCal-Link zu deinem Stundenplan und bekommst Ausfall und Vertretung automatisch aufs iPhone oder iPad.
+- [Für Eltern](https://notenstern.de/eltern/): Was Eltern über die Schul-App Notenstern wissen sollten: welche Daten gespeichert werden, wie die Zustimmung unter 16 abläuft und was andere sehen können.
+- [Was ist Notenstern?](https://notenstern.de/ueber/): Notenstern ist eine kostenlose Schul-App für iPhone und iPad mit Notenrechner, Stundenplan, Hausaufgabenheft und Karteikarten. Alle Fakten auf einen Blick.
+- [Beta testen](https://notenstern.de/beta/): Teste die Notenstern App als Beta auf iPhone und iPad. Kostenlos über Apples App TestFlight: so lädst du sie, und das passiert mit deinen Noten.
+- [Notenrechner](https://notenstern.de/notenrechner/): Notendurchschnitt online berechnen.
+
+## Hilfe
+- [Hilfe](https://notenstern.de/hilfe/)
+- [Erste Schritte](https://notenstern.de/hilfe/erste-schritte/)
+- [Hausaufgabenheft](https://notenstern.de/hilfe/hausaufgabenheft/)
+- [Noten](https://notenstern.de/hilfe/noten/)
+- [Lernen](https://notenstern.de/hilfe/lernen/)
+- [Klasse](https://notenstern.de/hilfe/klasse/)
+- [Erinnerungen](https://notenstern.de/hilfe/erinnerungen/)
+- [Fehlzeiten](https://notenstern.de/hilfe/fehlzeiten/)
+- [Freunde und Ligen](https://notenstern.de/hilfe/freunde-und-ligen/)
+- [Daten und Konto](https://notenstern.de/hilfe/daten-und-konto/)
+
+## Rechtliches
+- [Datenschutz](https://notenstern.de/datenschutz/)
+- [Impressum](https://notenstern.de/impressum/)
+- [Nutzungsbedingungen](https://notenstern.de/nutzungsbedingungen/)
