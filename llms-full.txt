@@ -1,0 +1,346 @@
+# Notenstern
+
+> Eine kostenlose Schul-App für Schülerinnen und Schüler in Deutschland. Du trägst deine Noten ein und siehst sofort deinen Notendurchschnitt, hast Stundenplan, Hausaufgaben und Prüfungen dabei und lernst mit Karteikarten und Quiz.
+
+## Fakten
+- Name: Notenstern
+- Art: Schul-App und Schulplaner
+- Geräte: iPhone ab iOS 17, iPad ab iPadOS 17
+- Preis: kostenlos, ohne Abo und ohne Werbung
+- Sprache: Deutsch
+- Gedacht für: Schülerinnen und Schüler in Deutschland, alle Schulformen
+- Stand: öffentliche Beta über TestFlight seit Dezember 2026
+- Anbieter: Özgür Dogan
+- Website: notenstern.de
+- Kontakt: info@notenstern.de
+- Beta laden (TestFlight): https://testflight.apple.com/join/mUKawcFx
+
+## Fragen und Antworten
+
+### Was ist Notenstern?
+
+Eine kostenlose Schul-App für Schülerinnen und Schüler in Deutschland. Du trägst deine Noten ein und siehst sofort deinen Notendurchschnitt, hast Stundenplan, Hausaufgaben und Prüfungen dabei und lernst mit Karteikarten und Quiz.
+
+### Gibt es Notenstern schon im App Store?
+
+Noch nicht. Bis dahin kannst du die Beta testen. Du brauchst dafür Apples kostenlose App TestFlight und ein iPhone oder iPad.
+
+### Was kostet Notenstern?
+
+Nichts. Zum Start sind alle Funktionen kostenlos, du schließt kein Abo ab und es gibt keine Werbung. Wenn sich daran etwas ändert, sagen wir es dir vorher in der App.
+
+### Auf welchen Geräten läuft die App?
+
+Auf jedem iPhone ab iOS 17 und jedem iPad ab iPadOS 17. Auf dem iPad ist alles so angeordnet, dass du den größeren Bildschirm auch nutzt.
+
+### Passt das zu meiner Schule?
+
+Notenstern rechnet mit Noten von 1 bis 6, Punkten von 0 bis 15 oder Prozent und kennt die Ferien und Feiertage aller Bundesländer. Wie viel schriftlich und mündlich zählt, legst du für jedes Fach fest.
+
+### Brauche ich ein Konto?
+
+Ja, ein kostenloses. Damit sind deine Noten auf iPhone und iPad gleich und gehen bei einem neuen Gerät nicht verloren.
+
+### Ich bin unter 16. Geht das trotzdem?
+
+Ja, mit Zustimmung deiner Eltern. Du gibst ihre E-Mail-Adresse an, sie bekommen einen Code und bestätigen damit.
+
+### Woher kommt mein Stundenplan?
+
+Aus einem Foto, einem Screenshot, einer Kalenderdatei oder dem Kalender-Link deiner Schule. Du kannst ihn auch von Hand eintragen.
+
+### Funktioniert Notenstern mit Untis?
+
+Ja, über den Kalender-Link. Du kopierst ihn bei WebUntis unter „Mein Stundenplan“ und fügst ihn in der App ein. Fehlt der Link dort, hat deine Schule ihn nicht freigegeben. Dann reicht ein Screenshot. Notenstern ist kein Angebot von Untis.
+
+### Stehen Aufgaben aus dem Hausaufgabenheft auch woanders?
+
+Ja. Was du ins Heft schreibst, steht auch im Kalender, im Stundenplan und in deiner Aufgabenliste. Abhaken kannst du überall.
+
+### Wie finde ich meine Freunde?
+
+Leute deiner Schule siehst du in einer Liste, wenn sie das eingeschaltet haben. Alle anderen findest du über ihren genauen Nutzernamen. Oder du verbindest deine Kontakte: Dann siehst du, wer dabei ist und auch dich gespeichert hat. Namen aus deinem Adressbuch verlassen dein Gerät nicht.
+
+### Wie funktioniert die Klasse?
+
+Jemand von euch erstellt sie und schickt den Code in den Klassenchat. Wer dabei ist, sieht die Arbeiten, Termine und Hausaufgaben, die für alle eingetragen wurden, und übernimmt sie in den eigenen Plan. Wer die Klasse verwaltet, kann auch den Stundenplan für alle freigeben. Bis zu 40 Leute passen hinein.
+
+### Läuft der Lernassistent auf jedem Gerät?
+
+Nein. Er braucht Apple Intelligence und iOS 26, zum Beispiel auf einem iPhone 15 Pro oder neuer. Karteikarten, Quiz und Lernzettel funktionieren auf allen Geräten.
+
+### Wer kann meine Noten sehen?
+
+Niemand, solange du sie nicht freigibst. Du entscheidest bei jeder Person einzeln, ob sie deine Serie, deinen Schnitt oder nichts davon sieht.
+
+### Was kostet die Hausaufgabenheft-App?
+
+Nichts. Notenstern ist kostenlos und zeigt keine Werbung.
+
+### Brauche ich einen Apple Pencil?
+
+Nein. Du kannst alles eintippen oder mit dem Finger schreiben. Mit dem Apple Pencil geht es auf dem iPad nur bequemer.
+
+### Gibt es das Heft auch für Android?
+
+Nein, Notenstern läuft auf iPhone und iPad ab iOS 17.
+
+### Erkennt die App jeden Stundenplan?
+
+Am besten klappt es mit einem geraden, scharfen Bild der ganzen Woche. Vor dem Übernehmen siehst du alles in einer Liste und kannst Fehler ausbessern.
+
+### Funktioniert das mit Untis?
+
+Ja, über den Kalender-Link, sofern deine Schule ihn freigegeben hat. Sonst reicht ein Screenshot aus der Untis-App.
+
+### Was kostet die Stundenplan-App?
+
+Nichts. Notenstern ist kostenlos und zeigt keine Werbung.
+
+### Wie viele Punkte sind eine 2?
+
+10, 11 oder 12 Punkte. 12 sind eine 2+, 11 eine glatte 2 und 10 eine 2−.
+
+### Wie viele Punkte sind eine 1?
+
+13, 14 oder 15 Punkte. 15 sind eine 1+, 14 eine glatte 1 und 13 eine 1−.
+
+### Was bedeuten 0 Punkte?
+
+0 Punkte sind eine 6. Ein Kurs mit 0 Punkten gilt in der Regel als nicht belegt. Was das für dich heißt, klärst du am besten gleich mit deiner Schule.
+
+### Warum kommt manchmal eine Note unter 1 heraus?
+
+Dann reicht eine einzelne Arbeit nicht mehr aus. Mit mehreren guten Noten kannst du es trotzdem noch schaffen.
+
+### Gilt das auch für die Zeugnisnote?
+
+Nur ungefähr. Für das Zeugnis zählen mündliche Noten mit, und deine Lehrkraft darf vom rechnerischen Schnitt abweichen.
+
+### Zählt mündlich immer weniger als schriftlich?
+
+Nein. In Nebenfächern zählt die Mitarbeit oft genauso viel oder mehr, vor allem wenn wenige Arbeiten geschrieben werden.
+
+### Wird am Ende gerundet?
+
+Meistens ja, aber nicht immer streng nach der Nachkommastelle. Deine Lehrkraft darf berücksichtigen, wie du dich entwickelt hast.
+
+### Warum sind die Sommerferien nicht überall gleich?
+
+Die Länder stimmen ihre Termine ab, damit nicht ganz Deutschland gleichzeitig in den Urlaub fährt. Deshalb beginnen sie gestaffelt.
+
+### Hat jedes Bundesland Winterferien?
+
+Nein. Manche Länder haben stattdessen längere Ferien zu anderen Zeiten. Steht bei deinem Land keine Zeile dafür, gibt es keine.
+
+### Kann ich für jedes Fach eigene Karten anlegen?
+
+Ja, so viele du willst. Jeder Stapel gehört zu einem deiner Fächer.
+
+### Was kostet die Karteikarten-App?
+
+Nichts. Notenstern ist kostenlos und zeigt keine Werbung.
+
+### Gehört Notenstern zu Untis?
+
+Nein. Notenstern ist ein eigenes Angebot und nicht mit Untis verbunden.
+
+### Geht das auch mit anderen Programmen?
+
+Ja, mit jedem Programm, das einen Kalender-Link anbietet. Er endet oft auf .ics.
+
+### Entstehen später Kosten?
+
+Zum Start sind alle Funktionen kostenlos, es gibt kein Abo. Sollte sich daran etwas ändern, steht das vorher in der App.
+
+### An wen kann ich mich wenden?
+
+Schreiben Sie an info@notenstern.de. Wer hinter Notenstern steht, finden Sie im Impressum.
+
+### Was kostet Notenstern?
+
+Nichts. Es gibt kein Abo und keine Werbung.
+
+### Gibt es Notenstern für Android?
+
+Nein, nur für iPhone und iPad.
+
+### Gehört Notenstern zu einer Schule oder Behörde?
+
+Nein. Notenstern ist ein unabhängiges Angebot.
+
+### Kostet die Beta etwas?
+
+Nein. Weder TestFlight noch Notenstern kosten etwas.
+
+### Sind meine Noten weg, wenn die App in den App Store kommt?
+
+Nein. Deine Einträge gehören zu deinem Konto. Du meldest dich in der neuen App an und machst weiter. Fotos bleiben auf dem Gerät, lösch die Beta also erst, wenn die neue App läuft.
+
+### Welches iPhone oder iPad brauche ich?
+
+Jedes mit iOS 17 oder iPadOS 17 und neuer.
+
+### Gibt es die Beta für Android?
+
+Nein, Notenstern gibt es nur für iPhone und iPad.
+
+### Ich bin unter 16. Darf ich mitmachen?
+
+Ja, mit Zustimmung deiner Eltern. Die App fragt nach ihrer E-Mail-Adresse, und sie bestätigen mit einem Code.
+
+### Wie berechne ich meinen Notendurchschnitt?
+
+Zähl alle Noten zusammen und teil die Summe durch die Anzahl. Aus 2, 3, 1 und 2 wird 8 geteilt durch 4, also ein Schnitt von 2,0.
+
+### Was mache ich, wenn eine Klassenarbeit doppelt zählt?
+
+Dann zählst du sie zweimal mit, bei den Noten und bei der Anzahl. Eine 3 in der Klassenarbeit und eine 1 im Test ergeben 3 plus 3 plus 1, geteilt durch 3, also 2,33.
+
+### Wie rechne ich schriftlich und mündlich zusammen?
+
+Rechne für beides einen eigenen Schnitt aus und nimm ihn mal seinen Anteil. Bei 60 Prozent schriftlich mit 2,0 und 40 Prozent mündlich mit 3,0 kommst du auf 2,4. Wie viel was zählt, legt deine Schule fest.
+
+### Wie wird aus dem Schnitt die Zeugnisnote?
+
+Meist wird gerundet, aus 2,4 wird eine 2 und aus 2,6 eine 3. Deine Lehrkraft darf davon abweichen, zum Beispiel wenn du dich zuletzt deutlich verbessert hast.
+
+### Wie trage ich eine Note ein?
+
+Tippe auf das Plus und dann auf Note eintragen . Oben wählst du, ob die Note schon da ist, du die Arbeit erst geschrieben hast oder sie noch kommt. Dann tippst du Fach und Note an, der Schnitt wird sofort neu berechnet. Über dasselbe Plus trägst du auch Hausaufgaben, Prüfungen und Termine ein.
+
+### Ich habe geschrieben, aber noch keine Note. Was mache ich?
+
+Wähle beim Eintragen Geschrieben . Die Arbeit steht dann im Cockpit und bei deinen Noten unter Note fehlt noch . Sobald du sie zurückbekommst, tippst du dort auf Eintragen .
+
+### Kann ich Arbeiten einfach fotografieren?
+
+Ja. Tippe auf das Plus, dann auf Arbeit fotografieren , und nimm eine oder mehrere zurückgegebene Arbeiten auf. Fach, Datum und Note werden erkannt. Danach prüfst du alles in einer Liste und trägst es zusammen ein. Das Foto hängt danach mit einer Büroklammer an der Note. Tippe auf das kleine Blatt, um die Arbeit wieder anzusehen. Die Fotos bleiben auf deinem Gerät.
+
+### Kann ich meine bisherigen Noten importieren?
+
+Ja. Öffne Noten und tippe auf Noten importieren . Nimm einen Screenshot deiner Notenübersicht, eine E-Mail oder eingefügten Text. Die App liest Fach, Art, Datum und Note auf deinem Gerät. Was nicht eindeutig ist, steht unter Bitte prüfen . Du bestätigst jede Note einzeln oder alle zusammen, erst danach wird etwas eingetragen.
+
+### Wie übernehme ich meinen Stundenplan?
+
+Öffne Plan , dann Stundenplan . Am schnellsten geht es mit einem Screenshot der ganzen Woche. Du kannst auch den gedruckten Plan gerade von oben fotografieren oder eine Kalenderdatei übernehmen. Prüfe danach, ob alles richtig erkannt wurde, oder trage die Stunden von Hand ein.
+
+### Wie stelle ich Pausen und Stundenzeiten ein?
+
+Tippe im Profil auf das Zahnrad, dann auf Schule und Stundenzeiten und Wochen . Dort legst du fest, wann die 1. Stunde beginnt, wie lange eine Stunde dauert und wann Pause ist. Über Pause hinzufügen trägst du jede feste Pause ein, die Stunden danach rücken von selbst nach hinten.
+
+### Wie kommen Ausfälle und Vertretungen automatisch in die App?
+
+Über einen Kalender-Link deiner Schule. Danach gleicht die App deinen Plan selbst ab und meldet dir Änderungen. Nutzt deine Schule Untis, öffne Plan , dann Stundenplan , und tippe auf Deine Schule nutzt Untis? . Melde dich im Browser bei WebUntis an, öffne dort Mein Stundenplan , drei Punkte, iCal-Abo verwalten , kopiere den Link und füge ihn in der App ein. Fehlt der Punkt, hat deine Schule ihn für Schüler nicht freigegeben. Dann übernimmst du deinen Plan aus einem Screenshot. Andere Programme mit Kalender-Link funktionieren genauso. Notenstern ist kein Angebot von Untis und nicht mit Untis verbunden.
+
+### Wie trage ich ein Praktikum ein?
+
+Tippe auf das Plus, dann auf Termin , und wähle Praktikum . Du trägst den Zeitraum ein, den Betrieb und, solange du noch suchst, wo du schon angefragt hast. Im Kalender ist die ganze Zeit markiert.
+
+### Wie schreibe ich etwas ins Heft?
+
+Öffne Plan , dann Heft , und tippe beim richtigen Tag auf eine freie Zeile. Wähl oben das Fach oder schreib es einfach mit, zum Beispiel „Mathe S. 42 Nr. 3“. Zum Blättern wischst du über die Seite oder nimmst die Pfeile.
+
+### Kann ich mit der Hand schreiben?
+
+Ja. Auf dem iPad schreibst du mit dem Apple Pencil einfach los. Auf dem iPhone tippst du auf den Stift und schreibst mit dem Finger. Dazu gibt es Textmarker, Radierer und fünf Farben. Erinnern kann dich die App nur an getippte Aufgaben, und die Handschrift bleibt auf dem Gerät, auf dem du geschrieben hast.
+
+### Kann ich das Heft gestalten?
+
+Ja. Tippe im Heft auf die Farbpalette. Dort suchst du dir Umschlag, Papier, Schrift und Tinte aus und bestimmst, wie viele Tage auf einer Seite stehen.
+
+### Stehen die Einträge auch woanders?
+
+Ja. Jede Zeile ist eine Aufgabe. Sie steht auch im Kalender, im Stundenplan und in der Aufgabenliste, und du kannst sie überall abhaken.
+
+### Warum weicht mein Schnitt von dem meiner Lehrkraft ab?
+
+Meist sind die Anteile anders. Tippe bei Noten oben auf die drei Punkte und dann auf Notensystem . Dort stellst du ein, wie viel schriftliche und mündliche Leistungen zählen. Bei jedem Fach kannst du einen eigenen Anteil festlegen.
+
+### Kann ich eigene Notenarten anlegen?
+
+Ja. Tippe bei Noten auf die drei Punkte, dann auf Notensystem und Notenarten und Gewichtung . Dort legst du eigene Arten an, zum Beispiel eine Kurzarbeit, und bestimmst, wie viel sie zählen. Auch Klassenarbeit, Test und die anderen mitgelieferten Arten lassen sich anders gewichten oder ausblenden.
+
+### Kann ich mit Punkten rechnen?
+
+Ja. Unter Notensystem wählst du Noten von 1 bis 6, Punkte von 0 bis 15 oder Prozent.
+
+### Was bedeutet „Was brauche ich?“
+
+Du gibst dein Ziel an, die App rechnet aus, welche Note dafür in der nächsten Arbeit nötig ist. Du findest es bei Noten über die drei Punkte und bei jedem Fach.
+
+### Was kann der Lernassistent?
+
+Er fragt dich ab, erklärt dir Schritt für Schritt, was du nicht verstehst, und hilft dir bei einer Aufgabe, die du fotografierst. Aus deinen Lernzetteln macht er Karteikarten und Quizfragen. Er kann sich irren, schau bei wichtigen Dingen also im Buch nach.
+
+### Warum fehlt der Lernassistent bei mir?
+
+Er braucht ein iPhone oder iPad mit Apple Intelligence und mindestens iOS 26, zum Beispiel ein iPhone 15 Pro oder neuer. Karteikarten, Quiz und Lernzettel funktionieren auf allen Geräten.
+
+### Wie erstelle ich eine Klasse?
+
+Öffne Profil , Klasse , und tippe auf Klasse erstellen . Danach bekommst du einen Code, den du in euren Klassenchat schicken kannst. Wer schon ein Konto hat, lässt sich auch direkt über den Nutzernamen einladen und bekommt dann eine E-Mail mit dem Code.
+
+### Was sehen die anderen in meiner Klasse?
+
+Deinen Namen, deinen Nutzernamen und dein Bildzeichen, dazu die Arbeiten, Termine und Hausaufgaben, bei denen du unter Für wen? deine Klasse gewählt hast. Voreingestellt ist immer Nur für mich . Bei Hausaufgaben und Terminen gehören die Notizen dazu, bei Arbeiten nicht. Noten, Fotos und Dateien teilt die App nie.
+
+### Wie bekommen alle denselben Stundenplan?
+
+Wer die Klasse verwaltet, öffnet Plan , tippt oben noch einmal auf Stundenplan und schaltet die Freigabe ein. Die anderen sehen Fächer, Räume und Zeiten, aber keine Lehrkräfte und keine Notizen. Ändert sich der Stundenplan, ändert er sich bei allen.
+
+### Wie wechsle ich zwischen meinem Stundenplan und dem der Klasse?
+
+Tippe bei Plan oben noch einmal auf Stundenplan und wähle Mein Stundenplan oder deine Klasse. Dein eigener Stundenplan bleibt dabei erhalten, du kannst jederzeit zurück. Stehen im Plan der Klasse Fächer, die du nicht hast, fragt die App beim ersten Mal nach und lässt sie weg.
+
+### Wie oft bekomme ich Mitteilungen aus der Klasse?
+
+Höchstens jede halbe Stunde, und nur wenn wirklich etwas Neues dazugekommen ist. Nachts bleibt es still. Abschalten kannst du sie in der Klasse über die drei Punkte.
+
+### Jemand hat Unsinn eingetragen. Was mache ich?
+
+Öffne den Eintrag und wähle Melden . Für dich ist er sofort weg. Wer die Klasse verwaltet, kann Einträge und Mitglieder auch entfernen.
+
+### Warum kommen keine Mitteilungen?
+
+Prüfe in den iOS-Einstellungen, ob Mitteilungen für die App erlaubt sind. In der App tippst du im Profil auf das Zahnrad und dann auf Mitteilungen .
+
+### Wie trage ich ein, dass ich krank war?
+
+Öffne Plan , dann Tag , und tippe auf Gefehlt . Für eine einzelne Stunde tippst du die Stunde an. Den Überblick findest du unter Plan , Fehlzeiten . Deine Schule musst du weiterhin selbst informieren.
+
+### Wie finde ich meine Freunde?
+
+Öffne Profil , Freunde , und tippe oben auf Leute finden . Wer auf deine Schule geht, steht dort in der Liste und trägt das Abzeichen Deine Schule . Alle anderen findest du über ihren genauen Nutzernamen. Dafür muss ihr Profil und deins für alle offen sein, das stellst du in den Einstellungen für Freunde ein.
+
+### Wie funktioniert „Kontakte verbinden“?
+
+Du gibst deine Handynummer an und erlaubst den Zugriff auf deine Kontakte. Danach siehst du, wer davon schon dabei ist. Ihr seht euch nur, wenn ihr beide verbunden seid und euch gegenseitig in den Kontakten habt. Namen aus deinem Adressbuch verlassen dein Gerät nicht. Trennen kannst du die Verbindung jederzeit, dann löschen wir alles, was dazu gespeichert war.
+
+### Wer sieht meine Noten?
+
+Niemand, solange du sie nicht freigibst. Du entscheidest bei jeder Person einzeln, ob sie deine Serie, deinen Schnitt oder nichts davon sieht.
+
+### Was mache ich, wenn jemand beleidigend ist?
+
+Öffne das Profil der Person und wähle Melden oder Blockieren . Die Person erfährt nicht, dass du sie gemeldet hast.
+
+### Meine Meldung oder Sperre ist falsch. Was kann ich tun?
+
+Tippe im Profil auf die Glocke, wähle die Entscheidung aus und lege Widerspruch ein. Ein Mensch prüft ihn, das Ergebnis steht danach im Postfach.
+
+### Meine Serie ist gerissen. Kann ich sie retten?
+
+Wenn nur ein einziger Tag fehlt und deine Serie vorher mindestens drei Tage lang war, ja. Die App zeigt dir dann Freunde fragen . Hilft dir jemand, geht deine Serie weiter. Das geht einmal im Monat und kostet deine Freunde nichts.
+
+### Wie sichere ich meine Daten?
+
+Deine Eintragungen sind mit deinem Konto auf allen deinen Geräten. Fotos und Anhänge bleiben auf dem Gerät, auf dem du sie hinzugefügt hast. Zusätzlich kannst du sie exportieren: im Profil auf das Zahnrad tippen, dann auf Daten und Daten exportieren .
+
+### Wie lösche ich mein Konto?
+
+Tippe im Profil auf das Zahnrad, dann auf Konto und Konto löschen . Alle Daten werden dabei auch auf dem Server gelöscht. Das lässt sich nicht rückgängig machen.
+
+### Was kostet Notenstern Plus?
+
+In der Startphase nichts. Du schließt kein Abo ab. Wir sagen dir in der App Bescheid, bevor sich daran etwas ändert.

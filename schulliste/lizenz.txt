@@ -1,0 +1,13 @@
+Schulen in Sachsen-Anhalt (sachsen-anhalt.csv)
+
+Diese Datenbank enthält Daten aus OpenStreetMap, © OpenStreetMap-Mitwirkende, Stand 15. Dezember 2026.
+https://www.openstreetmap.org/copyright
+
+Sie steht unter der Open Database License (ODbL) 1.0: Sie darf frei genutzt, weitergegeben und verändert werden, wenn die
+Quelle genannt wird und veränderte Fassungen unter derselben Lizenz weitergegeben werden.
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Gegenüber OpenStreetMap wurden Schreibweisen vereinheitlicht, doppelte Einträge zusammengefasst, Einrichtungen ohne Schulbetrieb
+weggelassen und Schulart, Postleitzahl und Ort ergänzt. Postleitzahl und Ort stammen ebenfalls aus OpenStreetMap.
+
+Aufbau: UTF-8, Trennzeichen Semikolon, Spalten Kennung, Name, Schulart, Postleitzahl, Ort.
